@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ОФІЦІЙНА ЗАЯВА №01 — Бюро Романтичного Протоколу (1 Місяць Разом)</title>
+  <title>Один Місяць Разом — Інтерактивні Попапи та Сейф 0911</title>
 
-  <!-- Елегантна кирилична типографіка для заголовків та чистий читабельний шрифт для тексту -->
+  <!-- Елегантна типографіка для заголовків та чистий контрастний шрифт для тексту -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -15,22 +15,25 @@
 
   <style>
     /* =====================================================================
-     * 1. ДИЗАЙН-ТОКЕНИ ТА ТІЛЕСНО-РОЖЕВА ПАЛІТРА (BLUSH / POWDER / PEACH / CREAM)
+     * 1. ДИЗАЙН-ТОКЕНИ ТА ТІЛЕСНО-РОЖЕВА ПАЛІТРА З ВИСОКОЮ КОНТРАСТНІСТЮ
      * ===================================================================== */
     :root {
-      --bg-cream: #FFF9F7;
-      --bg-blush: #F7DCE0;
-      --bg-powder: #EBC3C9;
-      --bg-peach: #F3C6B8;
-      --surface-card: #FFFDFC;
-      --surface-soft: #FDF1F0;
-      --rosegold-main: #C88A7A;
-      --rosegold-deep: #B77464;
-      --rosegold-light: #DFAAA0;
-      --text-main: #3E272B;
-      --text-muted: #6F5156;
-      --border-soft: rgba(183, 116, 100, 0.25);
-      --border-strong: rgba(183, 116, 100, 0.45);
+      --bg-cream: #FFF8F6;
+      --bg-blush: #F8DCE1;
+      --bg-powder: #ECC3CA;
+      --bg-peach: #F4C5B6;
+      --surface-card: #FFFFFF;
+      --surface-soft: #FDF2F1;
+      --rosegold-main: #C48272;
+      --rosegold-deep: #9E5A4B;
+
+      /* Висококонтрастні кольори тексту для легкого читання */
+      --text-primary: #2D181C;
+      --text-secondary: #4D3136;
+      --text-muted: #5E3F45;
+
+      --border-soft: rgba(158, 90, 75, 0.24);
+      --border-strong: rgba(158, 90, 75, 0.45);
 
       --radius-card: 22px;
       --radius-inner: 16px;
@@ -38,9 +41,9 @@
       --radius-pill: 999px;
       --control-height: 44px;
 
-      --shadow-card: 0 16px 38px -16px rgba(62, 39, 43, 0.13);
-      --shadow-btn: 0 8px 20px -6px rgba(183, 116, 100, 0.42);
-      --shadow-modal: 0 26px 64px -16px rgba(62, 39, 43, 0.3);
+      --shadow-card: 0 16px 38px -18px rgba(45, 24, 28, 0.16);
+      --shadow-btn: 0 8px 20px -6px rgba(158, 90, 75, 0.38);
+      --shadow-modal: 0 28px 68px -18px rgba(45, 24, 28, 0.36);
     }
 
     *, *::before, *::after {
@@ -63,33 +66,33 @@
     body {
       font-family: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
       font-size: 16px;
-      line-height: 1.58;
-      color: var(--text-main);
+      line-height: 1.62;
+      color: var(--text-primary);
       background-color: var(--bg-cream);
       background-image:
-        radial-gradient(circle at 12% 8%, rgba(247, 220, 224, 0.75) 0%, transparent 42%),
-        radial-gradient(circle at 88% 16%, rgba(243, 198, 184, 0.6) 0%, transparent 44%),
-        radial-gradient(circle at 50% 92%, rgba(235, 195, 201, 0.55) 0%, transparent 52%);
+        radial-gradient(circle at 12% 8%, rgba(248, 220, 225, 0.72) 0%, transparent 42%),
+        radial-gradient(circle at 88% 16%, rgba(244, 197, 182, 0.56) 0%, transparent 44%),
+        radial-gradient(circle at 50% 92%, rgba(236, 195, 202, 0.52) 0%, transparent 52%);
       overflow-wrap: break-word;
       word-wrap: break-word;
     }
 
+    body.modal-open {
+      overflow: hidden;
+    }
+
     h1, h2, h3, h4, .font-official {
       font-family: 'Cormorant Garamond', Georgia, serif;
-      color: var(--text-main);
+      color: var(--text-primary);
       margin: 0;
-      line-height: 1.15;
+      line-height: 1.16;
       overflow-wrap: break-word;
     }
 
     p {
       margin: 0;
+      color: var(--text-secondary);
       overflow-wrap: break-word;
-    }
-
-    code, pre {
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      max-width: 100%;
     }
 
     .sr-only {
@@ -102,7 +105,7 @@
     }
 
     /* =====================================================================
-     * 2. ПОЛОТНА АНІМАЦІЇ СЕРДЕЧОК ТА АДАПТИВНА ЦЕНТРАЛЬНА КОЛОНКА
+     * 2. ФОНОВІ СЕРДЕЧКА, САЛЮТ ТА ГОЛОВНА КАРТКА ЗАЯВИ №01
      * ===================================================================== */
     .hearts-bg-canvas,
     .hearts-fx-canvas {
@@ -119,7 +122,7 @@
     }
 
     .hearts-fx-canvas {
-      z-index: 65;
+      z-index: 90;
     }
 
     .page-wrapper {
@@ -128,7 +131,7 @@
       width: 100%;
       max-width: 820px;
       margin: 0 auto;
-      padding: 20px 16px 64px;
+      padding: 22px 16px 56px;
       display: grid;
       grid-template-columns: minmax(0, 1fr);
       gap: 20px;
@@ -157,55 +160,33 @@
       max-width: 100%;
     }
 
-    .sub-panel {
-      width: 100%;
-      max-width: 100%;
-      background: var(--surface-soft);
-      border: 1px solid var(--border-soft);
-      border-radius: var(--radius-inner);
-      padding: 18px;
-      display: grid;
-      grid-template-columns: minmax(0, 1fr);
-      gap: 14px;
-    }
-
-    .sub-panel > * {
-      min-width: 0;
-      max-width: 100%;
-    }
-
-    .section-head {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr);
-      gap: 6px;
-      min-width: 0;
-    }
-
     .kicker-label {
       display: inline-flex;
       align-items: center;
       flex-wrap: wrap;
       gap: 6px;
-      font-size: 11px;
+      font-size: 11.5px;
       font-weight: 700;
-      letter-spacing: 0.1em;
+      letter-spacing: 0.08em;
       text-transform: uppercase;
       color: var(--rosegold-deep);
       max-width: 100%;
     }
 
     .section-title {
-      font-size: clamp(26px, 5.4vw, 40px);
+      font-size: clamp(28px, 5.5vw, 42px);
       font-weight: 700;
+      color: var(--text-primary);
     }
 
     .section-subtitle {
-      font-size: clamp(14px, 3.6vw, 15.5px);
-      color: var(--text-muted);
+      font-size: clamp(14.5px, 3.6vw, 16px);
+      color: var(--text-secondary);
+      line-height: 1.58;
     }
 
     /* =====================================================================
-     * 3. КНОПКИ, БЕЙДЖІ ТА АДАПТИВНІ РЯДИ ДІЙ
+     * 3. КНОПКИ ТА БЕЙДЖІ
      * ===================================================================== */
     .btn-primary,
     .btn-secondary,
@@ -222,7 +203,6 @@
       font-size: 13.5px;
       font-weight: 600;
       line-height: 1.25;
-      text-decoration: none;
       text-align: center;
       cursor: pointer;
       border: 1px solid transparent;
@@ -241,7 +221,7 @@
 
     .btn-primary {
       background: linear-gradient(135deg, var(--rosegold-main) 0%, var(--rosegold-deep) 100%);
-      color: #FFFDFC;
+      color: #FFFFFF;
       box-shadow: var(--shadow-btn);
     }
 
@@ -256,7 +236,7 @@
 
     .btn-secondary {
       background: var(--bg-blush);
-      color: var(--text-main);
+      color: var(--text-primary);
       border-color: var(--border-strong);
     }
 
@@ -267,7 +247,7 @@
 
     .btn-ghost {
       background: var(--surface-card);
-      color: var(--text-main);
+      color: var(--text-primary);
       border-color: var(--border-soft);
     }
 
@@ -286,9 +266,9 @@
       padding: 4px 12px;
       border-radius: var(--radius-pill);
       font-size: 12px;
-      font-weight: 600;
+      font-weight: 700;
       background: var(--bg-blush);
-      color: var(--text-main);
+      color: var(--text-primary);
       border: 1px solid var(--border-soft);
       white-space: normal;
       text-align: center;
@@ -296,11 +276,12 @@
 
     .badge-peach {
       background: var(--bg-peach);
+      color: var(--text-primary);
     }
 
     .badge-done {
       background: linear-gradient(135deg, var(--rosegold-main) 0%, var(--rosegold-deep) 100%);
-      color: #FFFDFC;
+      color: #FFFFFF;
       border-color: var(--rosegold-deep);
     }
 
@@ -314,7 +295,7 @@
     }
 
     /* =====================================================================
-     * 4. БЛОК 1: ОФІЦІЙНА ЗАЯВА №01 ТА ПІДПИС ДЛЯ ЗНЯТТЯ ПЛОМБИ
+     * 4. ГОЛОВНА ЗАЯВА №01 ТА ПАНЕЛЬ КНОПОК-ПОПАПІВ
      * ===================================================================== */
     .reg-grid {
       display: grid;
@@ -345,7 +326,7 @@
     .reg-val {
       font-size: 13px;
       font-weight: 700;
-      color: var(--text-main);
+      color: var(--text-primary);
       overflow-wrap: break-word;
     }
 
@@ -358,8 +339,8 @@
     }
 
     .seal-emblem {
-      width: 104px;
-      height: 104px;
+      width: 106px;
+      height: 106px;
       border-radius: var(--radius-pill);
       border: 2px dashed var(--rosegold-deep);
       background: linear-gradient(145deg, var(--bg-blush) 0%, var(--bg-peach) 100%);
@@ -369,9 +350,9 @@
       justify-content: center;
       text-align: center;
       padding: 8px;
-      transform: rotate(-7deg);
+      transform: rotate(-6deg);
       flex-shrink: 0;
-      box-shadow: inset 0 0 0 4px rgba(255, 253, 252, 0.72);
+      box-shadow: inset 0 0 0 4px rgba(255, 255, 255, 0.78);
     }
 
     .seal-emblem-top {
@@ -393,7 +374,7 @@
       font-size: 13px;
       font-weight: 700;
       line-height: 1.08;
-      color: var(--text-main);
+      color: var(--text-primary);
     }
 
     .decree-quote {
@@ -407,25 +388,195 @@
       min-width: 0;
     }
 
-    /* Полотно живого підпису */
-    .signature-pad-wrap {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr);
-      gap: 12px;
-      padding: 16px;
+    .decree-quote p {
+      color: var(--text-primary);
+    }
+
+    .certified-banner {
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 14px;
+      padding: 14px 16px;
       border-radius: var(--radius-inner);
-      background: var(--surface-soft);
+      background: linear-gradient(125deg, rgba(248, 220, 225, 0.85) 0%, rgba(244, 197, 182, 0.75) 100%);
       border: 1px solid var(--border-strong);
       min-width: 0;
     }
 
+    .certified-banner.is-visible {
+      display: flex;
+    }
+
+    .certified-sig-img {
+      max-width: 100%;
+      width: 210px;
+      height: 54px;
+      object-fit: contain;
+      background: #FFFFFF;
+      border-bottom: 1.5px solid var(--rosegold-deep);
+      border-radius: 8px 8px 0 0;
+      padding: 4px 10px;
+    }
+
+    /* Сітка кнопок-карток для відкриття попапів */
+    .popup-launcher-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .launcher-card {
+      position: relative;
+      width: 100%;
+      min-width: 0;
+      padding: 16px;
+      border-radius: var(--radius-inner);
+      background: var(--surface-soft);
+      border: 1.5px solid var(--border-soft);
+      text-align: left;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+      transition: transform 0.18s ease, background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .launcher-card:not(:disabled):hover {
+      transform: translateY(-2px);
+      background: #FFFFFF;
+      border-color: var(--rosegold-deep);
+      box-shadow: 0 12px 24px -14px rgba(45, 24, 28, 0.22);
+    }
+
+    .launcher-card:disabled {
+      opacity: 0.56;
+      cursor: not-allowed;
+      background: #FAF3F2;
+    }
+
+    .launcher-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      min-width: 0;
+    }
+
+    .launcher-icon {
+      font-size: 22px;
+      line-height: 1;
+      flex-shrink: 0;
+    }
+
+    .launcher-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--text-primary);
+      line-height: 1.15;
+    }
+
+    .launcher-cta {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--rosegold-deep);
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    /* =====================================================================
+     * 5. УНІВЕРСАЛЬНИЙ МОДАЛЬНИЙ ПОПАП (ЗАКРИТТЯ ПО КНОПЦІ, ФОНУ ТА ESC)
+     * ===================================================================== */
+    .popup-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 80;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      background: rgba(45, 24, 28, 0.54);
+      backdrop-filter: blur(4px);
+      overflow-y: auto;
+    }
+
+    .popup-backdrop.is-open {
+      display: flex;
+    }
+
+    @keyframes popupEnter {
+      from { opacity: 0; transform: translateY(14px) scale(0.97); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .popup-dialog {
+      position: relative;
+      width: 100%;
+      max-width: 680px;
+      max-height: calc(100vh - 32px);
+      overflow-y: auto;
+      background: var(--surface-card);
+      border: 1.5px solid var(--border-strong);
+      border-radius: var(--radius-card);
+      padding: 22px;
+      box-shadow: var(--shadow-modal);
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 16px;
+      animation: popupEnter 0.25s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    .popup-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border-soft);
+      min-width: 0;
+    }
+
+    .popup-header > div {
+      min-width: 0;
+      flex: 1 1 auto;
+    }
+
+    .popup-close-btn {
+      width: 40px;
+      height: 40px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--border-strong);
+      background: var(--surface-soft);
+      color: var(--text-primary);
+      font-size: 18px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: background-color 0.2s ease, transform 0.15s ease;
+    }
+
+    .popup-close-btn:hover {
+      background: var(--bg-blush);
+      transform: scale(1.05);
+    }
+
+    /* =====================================================================
+     * 6. ЕЛЕМЕНТИ ВСЕРЕДИНІ ПОПАПІВ
+     * ===================================================================== */
     .signature-canvas-box {
       position: relative;
       width: 100%;
-      max-width: 100%;
-      height: 160px;
+      height: 165px;
       border-radius: var(--radius-control);
-      background: var(--surface-card);
+      background: var(--surface-soft);
       border: 1.5px dashed var(--border-strong);
       overflow: hidden;
     }
@@ -434,7 +585,6 @@
       display: block;
       width: 100%;
       height: 100%;
-      max-width: 100%;
       touch-action: none;
       cursor: crosshair;
     }
@@ -443,9 +593,9 @@
       position: absolute;
       left: 16px;
       right: 16px;
-      bottom: 30px;
+      bottom: 28px;
       height: 1px;
-      background: rgba(183, 116, 100, 0.25);
+      background: rgba(158, 90, 75, 0.28);
       pointer-events: none;
     }
 
@@ -457,179 +607,59 @@
       justify-content: center;
       padding: 14px;
       text-align: center;
-      font-size: 13.5px;
-      font-weight: 500;
-      color: var(--text-muted);
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-secondary);
       pointer-events: none;
-      transition: opacity 0.25s ease;
+      transition: opacity 0.2s ease;
     }
 
     .signature-hint-overlay.is-hidden {
       opacity: 0;
     }
 
-    /* Впечатаний підпис та печатка */
-    .imprinted-seal-panel {
-      display: none;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 16px;
-      padding: 16px 18px;
+    @keyframes anomalyPulse {
+      0% { transform: scale(1); }
+      35% { transform: scale(1.015) translateX(-3px); }
+      70% { transform: scale(1.01) translateX(3px); }
+      100% { transform: scale(1); }
+    }
+
+    .anomaly-box {
+      padding: 18px;
       border-radius: var(--radius-inner);
-      background: linear-gradient(125deg, rgba(247, 220, 224, 0.8) 0%, rgba(243, 198, 184, 0.7) 100%);
-      border: 1px solid var(--border-strong);
-      min-width: 0;
-    }
-
-    .imprinted-seal-panel.is-visible {
-      display: flex;
-    }
-
-    .imprinted-stroke-preview {
-      max-width: 100%;
-      width: 220px;
-      height: 60px;
-      object-fit: contain;
-      border-bottom: 1.5px solid var(--rosegold-deep);
-      background: rgba(255, 253, 252, 0.76);
-      border-radius: 10px 10px 0 0;
-      padding: 4px 10px;
-    }
-
-    .wax-seal-badge {
-      width: 106px;
-      height: 106px;
-      border-radius: var(--radius-pill);
-      border: 3px solid var(--rosegold-deep);
-      background: radial-gradient(circle at 32% 28%, #E6ABA0 0%, var(--rosegold-deep) 88%);
-      color: #FFFDFC;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      padding: 8px;
-      flex-shrink: 0;
-      transform: rotate(-9deg);
-      box-shadow: 0 10px 22px -8px rgba(183, 116, 100, 0.65), inset 0 0 0 3px rgba(255, 253, 252, 0.35);
-    }
-
-    @keyframes stampDrop {
-      0% { opacity: 0; transform: scale(1.8) rotate(-20deg); }
-      68% { opacity: 1; transform: scale(0.95) rotate(-7deg); }
-      100% { opacity: 1; transform: scale(1) rotate(-9deg); }
-    }
-
-    .stamp-drop {
-      animation: stampDrop 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-    }
-
-    /* =====================================================================
-     * 5. ПЛОМБА ДО ПІДПИСУ ТА НЕСТАНДАРТНИЙ ДЕТЕКТОР НЕЙМОВІРНОСТІ
-     * ===================================================================== */
-    .sealed-stage {
-      position: relative;
+      background: var(--surface-soft);
+      border: 1.5px solid var(--border-strong);
       display: grid;
       grid-template-columns: minmax(0, 1fr);
-      gap: 20px;
-      min-width: 0;
-    }
-
-    .sealed-stage.is-locked .locked-content-body {
-      filter: blur(5px);
-      opacity: 0.42;
-      pointer-events: none;
-      user-select: none;
-    }
-
-    .seal-lock-overlay {
-      position: relative;
-      z-index: 5;
-      padding: 20px;
-      border-radius: var(--radius-card);
-      background: rgba(255, 253, 252, 0.95);
-      border: 2px dashed var(--rosegold-deep);
-      box-shadow: var(--shadow-card);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 14px;
-      min-width: 0;
-    }
-
-    .sealed-stage:not(.is-locked) .seal-lock-overlay {
-      display: none;
-    }
-
-    .panel-top-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
       gap: 10px;
-      min-width: 0;
+      transition: background-color 0.3s ease, border-color 0.3s ease;
     }
 
-    .panel-top-row > div {
-      min-width: 0;
-      flex: 1 1 220px;
+    .anomaly-box.is-pulsing {
+      animation: anomalyPulse 0.38s ease;
     }
 
-    .detector-readout {
-      display: inline-flex;
-      align-items: baseline;
-      gap: 8px;
-      padding: 6px 14px;
-      border-radius: var(--radius-pill);
-      background: var(--bg-blush);
-      border: 1px solid var(--border-soft);
-      max-width: 100%;
+    .anomaly-box.tone-peach {
+      background: #FDF1EC;
     }
 
-    .detector-score {
+    .anomaly-box.tone-powder {
+      background: #F9E7EC;
+    }
+
+    .anomaly-box.tone-blush {
+      background: #FCEBED;
+    }
+
+    .anomaly-quote {
       font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: 28px;
+      font-size: clamp(22px, 4.8vw, 28px);
       font-weight: 700;
-      line-height: 1;
-      color: var(--rosegold-deep);
+      color: var(--text-primary);
+      line-height: 1.25;
     }
 
-    .detector-canvas-frame {
-      position: relative;
-      width: 100%;
-      max-width: 100%;
-      height: 220px;
-      border-radius: var(--radius-inner);
-      overflow: hidden;
-      border: 1.5px solid var(--border-strong);
-      background: radial-gradient(circle at 50% 50%, #FFF5F3 0%, #F7DCE0 62%, #F3C6B8 100%);
-    }
-
-    .detector-canvas {
-      display: block;
-      width: 100%;
-      height: 100%;
-      max-width: 100%;
-      touch-action: none;
-      cursor: pointer;
-    }
-
-    .compliment-flash-box {
-      padding: 14px 16px;
-      border-radius: var(--radius-control);
-      background: var(--surface-card);
-      border: 1px solid var(--border-strong);
-      font-size: 14px;
-      font-weight: 600;
-      color: var(--text-main);
-      overflow-wrap: break-word;
-    }
-
-    /* =====================================================================
-     * 6. ПОСТАНОВИ, БОНУСИ ТА МІНІ-ГРА «ЛОВИ ЛИШЕ ЧЕРВОНІ СЕРДЕЧКА»
-     * ===================================================================== */
     .decrees-list {
       display: grid;
       grid-template-columns: minmax(0, 1fr);
@@ -639,135 +669,82 @@
     .decree-item {
       border: 1px solid var(--border-soft);
       border-radius: var(--radius-inner);
-      background: var(--surface-card);
-      overflow: hidden;
-      min-width: 0;
-    }
-
-    .decree-header-row {
-      display: flex;
-      align-items: stretch;
-      justify-content: space-between;
+      background: var(--surface-soft);
+      padding: 12px 14px;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
       gap: 8px;
-      padding: 10px 12px;
-      flex-wrap: wrap;
-      min-width: 0;
     }
 
-    .decree-toggle-btn {
-      flex: 1 1 220px;
-      min-width: 0;
-      padding: 4px 6px;
-      background: transparent;
-      border: none;
-      color: var(--text-main);
-      font-family: 'Manrope', sans-serif;
-      font-size: 14px;
-      font-weight: 600;
-      text-align: left;
-      cursor: pointer;
+    .decree-row {
       display: flex;
-      align-items: flex-start;
+      align-items: center;
       justify-content: space-between;
+      flex-wrap: wrap;
       gap: 10px;
     }
 
-    .decree-heading-text {
-      min-width: 0;
-      overflow-wrap: break-word;
-    }
-
-    .decree-tag {
-      padding: 3px 9px;
-      border-radius: 8px;
-      background: var(--bg-blush);
-      color: var(--rosegold-deep);
-      font-size: 11px;
+    .decree-title {
+      font-size: 14.5px;
       font-weight: 700;
-      flex-shrink: 0;
+      color: var(--text-primary);
+      flex: 1 1 200px;
     }
 
-    .decree-status-btn {
+    .decree-check-btn {
       min-height: 36px;
       padding: 6px 12px;
       border-radius: var(--radius-pill);
       border: 1px solid var(--border-strong);
-      background: var(--surface-soft);
-      color: var(--text-main);
+      background: #FFFFFF;
+      color: var(--text-primary);
       font-family: 'Manrope', sans-serif;
       font-size: 12px;
       font-weight: 700;
       cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      flex-shrink: 0;
-      transition: background-color 0.2s ease, color 0.2s ease, transform 0.15s ease;
     }
 
-    .decree-status-btn:hover {
-      background: var(--bg-blush);
-      transform: translateY(-1px);
-    }
-
-    .decree-status-btn.is-confirmed {
+    .decree-check-btn.is-done {
       background: linear-gradient(135deg, var(--rosegold-main) 0%, var(--rosegold-deep) 100%);
-      color: #FFFDFC;
+      color: #FFFFFF;
       border-color: var(--rosegold-deep);
     }
 
-    .decree-body {
-      display: none;
-      padding: 12px 16px 14px;
-      font-size: 14px;
-      color: var(--text-muted);
-      border-top: 1px solid rgba(183, 116, 100, 0.14);
-      overflow-wrap: break-word;
-    }
-
-    .decree-item.is-open .decree-body {
-      display: block;
-    }
-
-    .bonus-card {
+    .bonus-panel {
+      padding: 16px;
+      border-radius: var(--radius-inner);
+      background: var(--surface-soft);
+      border: 1.5px solid var(--border-strong);
       display: grid;
       grid-template-columns: minmax(0, 1fr);
-      gap: 12px;
-      padding: 18px;
-      border-radius: var(--radius-inner);
-      background: var(--surface-card);
-      border: 1px solid var(--border-strong);
-      min-width: 0;
+      gap: 10px;
     }
 
     .bonus-quote {
       font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: clamp(20px, 4.5vw, 24px);
+      font-size: clamp(20px, 4.5vw, 25px);
       font-weight: 700;
-      color: var(--text-main);
-      overflow-wrap: break-word;
+      color: var(--text-primary);
     }
 
-    /* Міні-гра «Втомилась читати? Лови лише червоні сердечка!» */
-    .game-stats-strip {
+    /* Міні-гра з червоними сердечками */
+    .game-metrics {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 10px;
-      min-width: 0;
     }
 
-    .game-stat-box {
+    .game-metric-card {
       padding: 10px 12px;
       border-radius: var(--radius-control);
-      background: var(--surface-card);
+      background: var(--surface-soft);
       border: 1px solid var(--border-soft);
       display: flex;
       flex-direction: column;
       gap: 2px;
-      min-width: 0;
     }
 
-    .game-stat-label {
+    .game-metric-label {
       font-size: 11px;
       font-weight: 700;
       letter-spacing: 0.06em;
@@ -775,353 +752,273 @@
       color: var(--text-muted);
     }
 
-    .game-stat-value {
+    .game-metric-val {
       font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: 24px;
+      font-size: 23px;
       font-weight: 700;
-      line-height: 1.1;
       color: var(--rosegold-deep);
+      line-height: 1.1;
     }
 
-    .red-game-stage {
-      position: relative;
+    .red-game-box {
       width: 100%;
-      max-width: 100%;
-      height: 290px;
+      height: 270px;
       border-radius: var(--radius-inner);
-      overflow: hidden;
       border: 1.5px solid var(--border-strong);
-      background:
-        radial-gradient(circle at 20% 18%, rgba(247, 220, 224, 0.85) 0%, transparent 45%),
-        radial-gradient(circle at 82% 22%, rgba(243, 198, 184, 0.8) 0%, transparent 48%),
-        linear-gradient(180deg, #FFFDFC 0%, #FDF1F0 100%);
+      overflow: hidden;
+      background: linear-gradient(180deg, #FFFFFF 0%, #FDF2F1 100%);
     }
 
     .red-game-canvas {
       display: block;
       width: 100%;
       height: 100%;
-      max-width: 100%;
       touch-action: none;
       cursor: ew-resize;
     }
 
-    .game-feedback-banner {
-      padding: 12px 15px;
+    .game-status-msg {
+      padding: 11px 14px;
       border-radius: var(--radius-control);
-      background: var(--surface-card);
-      border: 1px solid var(--border-strong);
+      background: var(--surface-soft);
+      border: 1px solid var(--border-soft);
       font-size: 13.5px;
       font-weight: 600;
-      color: var(--text-main);
-      overflow-wrap: break-word;
+      color: var(--text-primary);
     }
 
     /* =====================================================================
-     * 7. СЕКРЕТНИЙ СЕЙФ СПОГАДІВ (0911) ТА ГАЛЕРЕЯ
+     * 7. СЕКРЕТНИЙ СЕЙФ (0911) ТА СЦЕНАРІЙ ЛИСТА З ПОЛУМ'ЯМ
      * ===================================================================== */
-    .vault-cabinet {
+    .vault-pin-box {
       width: 100%;
-      max-width: 420px;
+      max-width: 390px;
       margin: 0 auto;
-      padding: 20px;
-      border-radius: var(--radius-card);
+      padding: 18px;
+      border-radius: var(--radius-inner);
       background: var(--surface-soft);
-      border: 2px solid var(--border-strong);
+      border: 1.5px solid var(--border-strong);
       display: grid;
       grid-template-columns: minmax(0, 1fr);
-      gap: 14px;
-      min-width: 0;
+      gap: 12px;
     }
 
-    @keyframes vaultShake {
+    @keyframes shakeVault {
       0%, 100% { transform: translateX(0); }
-      18% { transform: translateX(-7px); }
-      36% { transform: translateX(7px); }
-      54% { transform: translateX(-5px); }
-      72% { transform: translateX(5px); }
-      90% { transform: translateX(-3px); }
+      20% { transform: translateX(-7px); }
+      40% { transform: translateX(7px); }
+      60% { transform: translateX(-5px); }
+      80% { transform: translateX(5px); }
     }
 
     .vault-shake {
-      animation: vaultShake 0.45s ease-in-out;
+      animation: shakeVault 0.42s ease-in-out;
     }
 
-    .vault-input {
+    .vault-pin-input {
       width: 100%;
-      max-width: 100%;
       height: var(--control-height);
-      padding: 0 12px;
       border-radius: var(--radius-control);
-      border: 1px solid var(--border-strong);
-      background: var(--surface-card);
-      color: var(--text-main);
-      font-size: 17px;
+      border: 1.5px solid var(--border-strong);
+      background: #FFFFFF;
+      color: var(--text-primary);
+      font-size: 18px;
       font-weight: 700;
-      letter-spacing: 0.3em;
+      letter-spacing: 0.32em;
       text-align: center;
       outline: none;
     }
 
-    .vault-input:focus {
+    .vault-pin-input:focus {
       border-color: var(--rosegold-deep);
-      box-shadow: 0 0 0 3px rgba(200, 138, 122, 0.22);
+      box-shadow: 0 0 0 3px rgba(196, 130, 114, 0.25);
     }
 
-    .keypad-grid {
+    .pin-keypad {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 8px;
-      width: 100%;
     }
 
-    .keypad-grid button {
-      width: 100%;
-      min-width: 0;
+    .pin-keypad button {
       height: var(--control-height);
       padding: 0 6px;
       font-size: 13.5px;
       font-weight: 700;
     }
 
-    .vault-feedback {
-      min-height: 22px;
+    .vault-err-text {
+      min-height: 20px;
       text-align: center;
       font-size: 13px;
-      font-weight: 600;
+      font-weight: 700;
       color: var(--rosegold-deep);
-      overflow-wrap: break-word;
     }
 
-    .vault-unlocked {
+    /* Сцена листа після сейфа: набір літер -> «Ой, не те…» -> вогонь -> справжній лист + сердечко */
+    .letter-scene-stage {
       display: none;
       grid-template-columns: minmax(0, 1fr);
-      gap: 16px;
-      min-width: 0;
+      gap: 14px;
     }
 
-    @keyframes vaultReveal {
-      from { opacity: 0; transform: scale(0.97) translateY(8px); }
-      to { opacity: 1; transform: scale(1) translateY(0); }
-    }
-
-    .vault-unlocked.is-open {
+    .letter-scene-stage.is-active {
       display: grid;
-      animation: vaultReveal 0.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
     }
 
-    .vault-open-banner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 12px;
-      padding: 14px 16px;
+    .letter-fire-arena {
+      position: relative;
+      width: 100%;
+      min-height: 330px;
       border-radius: var(--radius-inner);
-      background: var(--bg-blush);
-      border: 1px solid var(--border-strong);
-      min-width: 0;
-    }
-
-    .carousel-stage {
-      width: 100%;
-      max-width: 100%;
-      border-radius: var(--radius-inner);
+      border: 1.5px solid var(--border-strong);
+      background: radial-gradient(circle at 50% 25%, #FFF4EF 0%, #F9E6E2 100%);
+      padding: 20px 16px;
       overflow: hidden;
-      border: 1px solid var(--border-soft);
-      background: var(--surface-soft);
-    }
-
-    .carousel-img-box {
-      aspect-ratio: 16 / 10;
-      width: 100%;
-      background: var(--bg-blush);
-      overflow: hidden;
-    }
-
-    .carousel-img-box img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
-
-    .carousel-caption-bar {
-      padding: 14px 16px;
-      background: var(--surface-card);
       display: grid;
       grid-template-columns: minmax(0, 1fr);
-      gap: 4px;
+      place-items: center;
     }
 
-    .thumbs-strip {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(104px, 1fr));
-      gap: 10px;
+    .draft-sheet-card {
+      position: relative;
+      z-index: 2;
       width: 100%;
-    }
-
-    .thumb-card {
-      min-width: 0;
-      padding: 6px;
-      border-radius: var(--radius-control);
-      background: var(--surface-soft);
-      border: 2px solid transparent;
-      cursor: pointer;
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-      text-align: left;
-    }
-
-    .thumb-card.is-active {
-      border-color: var(--rosegold-deep);
-      background: var(--bg-blush);
-    }
-
-    .thumb-card img {
-      width: 100%;
-      aspect-ratio: 4 / 3;
-      object-fit: cover;
-      border-radius: 8px;
-      display: block;
-    }
-
-    .thumb-label {
-      font-size: 11px;
-      font-weight: 600;
-      color: var(--text-main);
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-
-    /* =====================================================================
-     * 8. СЕРДЕЧКО ВНИЗУ ТА МОДАЛЬНЕ ВІКНО З ІНСТРУКЦІЄЮ ЗАВАНТАЖЕННЯ ФОТО
-     * ===================================================================== */
-    .footer-heart-section {
-      width: 100%;
-      max-width: 100%;
+      max-width: 520px;
+      min-height: 230px;
+      padding: 24px 20px;
+      border-radius: 16px;
+      background: linear-gradient(165deg, #FFFFFF 0%, #FBEAE5 100%);
+      border: 1.5px solid var(--border-strong);
+      box-shadow: 0 14px 30px -14px rgba(45, 24, 28, 0.2);
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
       text-align: center;
       gap: 12px;
-      padding: 12px 0 6px;
+      transition: transform 0.7s ease, opacity 0.7s ease, box-shadow 0.6s ease, border-color 0.6s ease, filter 0.6s ease;
     }
 
-    @keyframes heartBeat {
-      0%, 100% { transform: scale(1); }
-      50% { transform: scale(1.08); }
+    .draft-sheet-card.is-burning {
+      border-color: #D9481E;
+      box-shadow: 0 0 42px rgba(255, 112, 36, 0.68), inset 0 0 38px rgba(120, 32, 12, 0.48);
+      filter: contrast(1.06) saturate(1.15);
     }
 
-    .heart-guide-btn {
-      width: 74px;
-      height: 74px;
+    .draft-sheet-card.is-burned-away {
+      opacity: 0;
+      transform: scale(0.9) translateY(-10px);
+      pointer-events: none;
+    }
+
+    .center-gibberish-text {
+      font-family: 'Manrope', monospace;
+      font-size: clamp(19px, 4.6vw, 26px);
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      color: var(--text-primary);
+      min-height: 36px;
+    }
+
+    .oops-not-that-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 14px;
       border-radius: var(--radius-pill);
-      border: 2px solid var(--surface-card);
-      background: linear-gradient(135deg, var(--rosegold-main) 0%, var(--rosegold-deep) 100%);
-      color: #FFFDFC;
-      font-size: 32px;
+      background: var(--bg-peach);
+      border: 1px solid var(--rosegold-deep);
+      color: var(--text-primary);
+      font-size: 13.5px;
+      font-weight: 700;
+      opacity: 0;
+      transform: translateY(6px);
+      transition: opacity 0.3s ease, transform 0.3s ease;
+    }
+
+    .oops-not-that-badge.is-shown {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .fire-overlay-canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 4;
+    }
+
+    .real-thankyou-letter {
+      position: relative;
+      z-index: 5;
+      display: none;
+      width: 100%;
+      max-width: 540px;
+      padding: 24px 20px;
+      border-radius: 18px;
+      background: #FFFFFF;
+      border: 1.5px solid var(--border-strong);
+      box-shadow: 0 18px 40px -14px rgba(45, 24, 28, 0.24);
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 12px;
+    }
+
+    @keyframes realLetterPop {
+      0% { opacity: 0; transform: scale(0.84) translateY(16px); }
+      100% { opacity: 1; transform: scale(1) translateY(0); }
+    }
+
+    .real-thankyou-letter.is-revealed {
+      display: flex;
+      animation: realLetterPop 0.6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    .emerged-heart-icon {
+      width: 72px;
+      height: 72px;
+      border-radius: var(--radius-pill);
+      background: radial-gradient(circle at 35% 30%, #FF8DA1 0%, #D92B3A 72%);
+      color: #FFFFFF;
+      font-size: 34px;
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      cursor: pointer;
-      box-shadow: var(--shadow-btn);
-      animation: heartBeat 2.3s infinite ease-in-out;
+      box-shadow: 0 0 0 8px rgba(248, 220, 225, 0.8);
     }
 
-    .heart-guide-btn:hover {
-      animation-play-state: paused;
-      transform: scale(1.1);
-    }
-
-    .modal-backdrop {
-      position: fixed;
-      inset: 0;
-      z-index: 55;
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 14px;
-      background: rgba(62, 39, 43, 0.5);
-      backdrop-filter: blur(4px);
-      overflow-y: auto;
-    }
-
-    .modal-backdrop.is-open {
-      display: flex;
-    }
-
-    .modal-dialog {
-      width: 100%;
-      max-width: 660px;
-      max-height: calc(100dvh - 28px);
-      overflow-y: auto;
-      overflow-x: hidden;
-      background: var(--bg-cream);
-      border: 1px solid var(--border-strong);
-      border-radius: var(--radius-card);
-      padding: 20px;
-      box-shadow: var(--shadow-modal);
-      display: grid;
-      grid-template-columns: minmax(0, 1fr);
-      gap: 14px;
-      min-width: 0;
-    }
-
-    .modal-header {
-      display: flex;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: 10px;
-      border-bottom: 1px solid var(--border-soft);
-      padding-bottom: 12px;
-      min-width: 0;
-    }
-
-    .modal-header > div {
-      min-width: 0;
-    }
-
-    .modal-close-btn {
-      width: 38px;
-      height: 38px;
-      border-radius: var(--radius-control);
-      border: 1px solid var(--border-soft);
-      background: var(--surface-card);
-      color: var(--text-main);
-      font-size: 16px;
+    .real-letter-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(26px, 5vw, 34px);
       font-weight: 700;
-      cursor: pointer;
-      flex-shrink: 0;
+      color: var(--text-primary);
     }
 
-    .code-snippet {
-      margin: 0;
-      padding: 12px;
-      border-radius: var(--radius-control);
-      background: var(--text-main);
-      color: var(--bg-cream);
-      font-size: 12px;
-      line-height: 1.5;
-      overflow-x: auto;
-      max-width: 100%;
+    .real-letter-body {
+      font-size: 15px;
+      line-height: 1.65;
+      color: var(--text-secondary);
+      max-width: 470px;
     }
 
-    /* Тост та вилітаючі сердечка */
+    /* =====================================================================
+     * 8. ТОСТ ТА КЛІК-СЕРДЕЧКА
+     * ===================================================================== */
     .toast-banner {
       position: fixed;
       top: 14px;
       left: 50%;
       transform: translate(-50%, -16px);
-      z-index: 70;
+      z-index: 95;
       max-width: calc(100vw - 24px);
       padding: 10px 16px;
       border-radius: var(--radius-pill);
-      background: var(--text-main);
-      color: var(--bg-cream);
+      background: var(--text-primary);
+      color: #FFFFFF;
       font-size: 12.5px;
       font-weight: 600;
       text-align: center;
@@ -1143,25 +1040,25 @@
       }
       100% {
         opacity: 0;
-        transform: translate(calc(-50% + var(--dx, 0px)), -106px) scale(1.12) rotate(var(--r1, 16deg));
+        transform: translate(calc(-50% + var(--dx, 0px)), -104px) scale(1.12) rotate(var(--r1, 16deg));
       }
     }
 
     .click-heart-pop {
       position: fixed;
       pointer-events: none;
-      z-index: 66;
+      z-index: 92;
       font-size: 18px;
       user-select: none;
-      animation: popHeart 0.92s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      animation: popHeart 0.9s cubic-bezier(0.16, 1, 0.3, 1) forwards;
     }
 
     /* =====================================================================
-     * 9. МЕДІА-ЗАПИТИ ДЛЯ СМАРТФОНІВ (320px–600px)
+     * 9. АДАПТИВНІСТЬ ДЛЯ ТЕЛЕФОНІВ (320px–600px)
      * ===================================================================== */
     @media (max-width: 600px) {
       .page-wrapper {
-        padding: 14px 12px 56px;
+        padding: 14px 12px 44px;
         gap: 16px;
       }
 
@@ -1169,11 +1066,6 @@
         padding: 16px;
         border-radius: 18px;
         gap: 14px;
-      }
-
-      .sub-panel {
-        padding: 14px;
-        gap: 12px;
       }
 
       .reg-grid {
@@ -1192,34 +1084,21 @@
         justify-self: start;
       }
 
-      .seal-emblem-main {
-        font-size: 11.5px;
-      }
-
-      .signature-canvas-box {
-        height: 145px;
-      }
-
-      .imprinted-seal-panel {
-        flex-direction: column;
-        align-items: flex-start;
-      }
-
-      .wax-seal-badge {
-        width: 94px;
-        height: 94px;
-      }
-
-      .detector-canvas-frame {
-        height: 190px;
-      }
-
-      .game-stats-strip {
+      .popup-launcher-grid {
         grid-template-columns: minmax(0, 1fr);
       }
 
-      .red-game-stage {
-        height: 255px;
+      .popup-dialog {
+        padding: 16px;
+        border-radius: 18px;
+      }
+
+      .game-metrics {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .red-game-box {
+        height: 245px;
       }
 
       .action-row .btn-primary,
@@ -1227,21 +1106,13 @@
       .action-row .btn-ghost {
         flex: 1 1 100%;
       }
-
-      .vault-cabinet {
-        padding: 14px;
-      }
-
-      .modal-dialog {
-        padding: 16px;
-      }
     }
   </style>
 </head>
 <body>
   <!-- Плаваючий фон із сердечок -->
   <canvas id="floatingHeartsCanvas" class="hearts-bg-canvas" aria-hidden="true"></canvas>
-  <!-- Шар салюту сердечок та конфеті -->
+  <!-- Шар салюту сердечок -->
   <canvas id="celebrationHeartsCanvas" class="hearts-fx-canvas" aria-hidden="true"></canvas>
 
   <!-- Сповіщення-тост -->
@@ -1249,415 +1120,336 @@
 
   <div class="page-wrapper">
     <!-- ===================================================================
-     * БЛОК 1: ОФІЦІЙНА ЗАЯВА №01 ТА ПІДПИС ДЛЯ ЗНЯТТЯ ПЛОМБИ
+     * ГОЛОВНА КАРТКА: 1 МІСЯЦЬ РАЗОМ ТА КНОПКИ-ПОПАПИ БЕЗ ПІДКАЗОК
      * =================================================================== -->
-    <section id="act-section" class="card-sheet">
-      <div class="reg-grid">
-        <div class="reg-cell">
-          <span class="reg-key">Бюро</span>
-          <span class="reg-val">Бюро Романтичного Протоколу та Щоденного Захоплення</span>
-        </div>
-        <div class="reg-cell">
-          <span class="reg-key">Реєстраційний №</span>
-          <span class="reg-val">ЗАЯВА №01 • 1 МІСЯЦЬ</span>
-        </div>
-        <div class="reg-cell">
-          <span class="reg-key">Дата акту</span>
-          <span id="actDateLabel" class="reg-val">Перший місяць разом</span>
-        </div>
-      </div>
-
+    <main class="card-sheet">
       <div class="statement-hero">
-        <div class="section-head">
-          <span class="kicker-label">Офіційний документ • Щоденне захоплення</span>
-          <h1 class="section-title">ОФІЦІЙНА ЗАЯВА №01</h1>
+        <div style="display:grid; gap:6px; min-width:0;">
+          <span class="kicker-label">Наш перший місяць разом</span>
+          <h1 class="section-title">Один місяць з тобою</h1>
           <p class="section-subtitle">
-            Складено з нагоди першого спільного місяця у ніжній атмосфері тепла, уваги та щирих емоцій.
+            Ти неймовірна, найпрекрасніша красотка. Дякую за кожну усмішку, тепло й легкість цього місяця. Обирай картку нижче — усе відкривається в окремих попапах.
           </p>
         </div>
 
-        <div class="seal-emblem" aria-label="Печатка 1 місяць разом">
-          <span class="seal-emblem-top">Офіційно</span>
+        <div class="seal-emblem" aria-label="1 місяць разом">
+          <span class="seal-emblem-top">Разом</span>
           <span class="seal-emblem-heart" aria-hidden="true">💗</span>
-          <span class="seal-emblem-main">1 МІСЯЦЬ<br />РАЗОМ</span>
+          <span class="seal-emblem-main">1 МІСЯЦЬ</span>
         </div>
       </div>
 
-      <div class="decree-quote">
-        <p>
-          <strong>Офіційно заявляю, що ти неймовірна, найпрекрасніша красотка</strong>, чия ніжність, чарівність і світло перетворили цей перший місяць на справжню подію особливого значення.
-        </p>
-        <p class="section-subtitle">
-          Щоб зняти офіційну пломбу з подальших розділів постанови, міні-гри відпочинку, сейфу спогадів і бонусів, залиш живий підпис на полотні нижче та засвідчи документ.
-        </p>
+      <!-- Блок засвідченого підпису (з'являється після підтвердження у попапі підпису) -->
+      <div id="certifiedSummaryBanner" class="certified-banner" aria-live="polite">
+        <div style="display:grid; gap:6px; min-width:0; flex:1 1 220px;">
+          <span class="kicker-label">Підпис підтверджено</span>
+          <h2 class="font-official" style="font-size:24px; font-weight:700;">Акт тепла підписано</h2>
+          <img id="summarySignatureImg" class="certified-sig-img" alt="Підтверджений підпис" />
+          <p id="summaryTimestamp" style="font-size:12.5px; color:var(--text-muted);"></p>
+        </div>
+        <span class="badge-pill badge-done">✓ 1 МІСЯЦЬ РАЗОМ</span>
       </div>
 
-      <!-- Крок 1: Полотно підпису для зняття пломби -->
-      <div class="signature-pad-wrap">
-        <div class="panel-top-row">
-          <div>
-            <span class="kicker-label">Крок 1 • Обов'язковий підпис</span>
-            <h2 class="font-official" style="font-size:24px; font-weight:700;">Полотно засвідчення підписом</h2>
+      <!-- Сітка карток для відкриття попапів: лише чисті короткі назви -->
+      <div class="popup-launcher-grid">
+        <button type="button" class="launcher-card" data-open-popup="popupSignature">
+          <div class="launcher-card-top">
+            <span class="launcher-icon" aria-hidden="true">✍️</span>
+            <span id="sealStatusChip" class="badge-pill">Крок 1</span>
           </div>
-          <span id="signatureStateBadge" class="badge-pill">Очікує підпису</span>
-        </div>
+          <span class="launcher-title">Твій підпис</span>
+          <span class="launcher-cta">Відкрити →</span>
+        </button>
 
-        <div class="signature-canvas-box">
-          <canvas id="signatureCanvas" class="signature-canvas" aria-label="Полотно для підпису"></canvas>
-          <div class="signature-baseline" aria-hidden="true"></div>
-          <div id="signatureHintOverlay" class="signature-hint-overlay">
-            Проведи пальцем або мишкою, щоб залишити підпис ✍️
+        <button type="button" class="launcher-card gated-popup-btn" data-open-popup="popupAnomaly" disabled>
+          <div class="launcher-card-top">
+            <span class="launcher-icon" aria-hidden="true">🌀</span>
+            <span class="badge-pill badge-peach">Імпульс</span>
           </div>
-        </div>
+          <span class="launcher-title">Аномалія захоплення</span>
+          <span class="launcher-cta">Відкрити →</span>
+        </button>
 
-        <div class="action-row">
-          <button id="certifySignatureBtn" type="button" class="btn-primary" disabled>
-            <span>🔏 Засвідчити та зняти пломбу</span>
-          </button>
-          <button id="clearSignatureBtn" type="button" class="btn-secondary">
-            <span>↺ Очистити полотно</span>
-          </button>
-        </div>
+        <button type="button" class="launcher-card gated-popup-btn" data-open-popup="popupDecrees" disabled>
+          <div class="launcher-card-top">
+            <span class="launcher-icon" aria-hidden="true">🎁</span>
+            <span class="badge-pill">10 бонусів</span>
+          </div>
+          <span class="launcher-title">Правила й бонуси</span>
+          <span class="launcher-cta">Відкрити →</span>
+        </button>
+
+        <button type="button" class="launcher-card gated-popup-btn" data-open-popup="popupGame" disabled>
+          <div class="launcher-card-top">
+            <span class="launcher-icon" aria-hidden="true">🧺</span>
+            <span class="badge-pill badge-peach">Гра</span>
+          </div>
+          <span class="launcher-title">Червоні сердечка</span>
+          <span class="launcher-cta">Відкрити →</span>
+        </button>
+
+        <button type="button" class="launcher-card gated-popup-btn" data-open-popup="popupVault" disabled style="grid-column: 1 / -1;">
+          <div class="launcher-card-top">
+            <span class="launcher-icon" aria-hidden="true">🔐</span>
+            <span class="badge-pill badge-done">Код 0911</span>
+          </div>
+          <span class="launcher-title">Сейф 0911</span>
+          <span class="launcher-cta">Відкрити →</span>
+        </button>
       </div>
-
-      <!-- Впечатаний підпис та печатка -->
-      <div id="imprintedSealPanel" class="imprinted-seal-panel" aria-live="polite">
-        <div style="display:grid; gap:8px; min-width:0; flex:1 1 220px;">
-          <span class="kicker-label">Підпис впечатано в акт • Пломбу знято</span>
-          <h3 class="font-official" style="font-size:25px; font-weight:700;">Акт №01 офіційно засвідчено!</h3>
-          <img id="imprintedSignatureImg" class="imprinted-stroke-preview" alt="Впечатаний підпис" />
-          <p id="imprintedTimestampText" class="section-subtitle" style="font-size:12.5px;"></p>
-        </div>
-        <div id="waxSealBadge" class="wax-seal-badge">
-          <span style="font-size:8.5px; font-weight:700; letter-spacing:0.1em; text-transform:uppercase;">Пломбу знято</span>
-          <span style="font-size:21px; line-height:1.15; margin:2px 0;" aria-hidden="true">💖</span>
-          <span class="font-official" style="font-size:12.5px; font-weight:700; line-height:1.05;">1 МІСЯЦЬ<br />РАЗОМ</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===================================================================
-     * ПЛОМБОВАНА ЗОНА: РОЗБЛОКОВУЄТЬСЯ ПІСЛЯ ЗАСВІДЧЕННЯ ПІДПИСУ
-     * =================================================================== -->
-    <div id="sealedStage" class="sealed-stage is-locked">
-      <div id="sealLockOverlay" class="seal-lock-overlay">
-        <div style="display:grid; gap:4px; min-width:0; flex:1 1 240px;">
-          <span class="kicker-label">Розділи під офіційною пломбою</span>
-          <h2 class="font-official" style="font-size:25px; font-weight:700;">
-            Засвідчи підпис вище, щоб пройти далі
-          </h2>
-          <p class="section-subtitle" style="font-size:13.5px;">
-            Після підпису відкриються гравітаційно-магнітний детектор, постанови, міні-гра з червоними сердечками та сейф 0911.
-          </p>
-        </div>
-        <a href="#act-section" class="btn-secondary">
-          <span>↑ До полотна підпису</span>
-        </a>
-      </div>
-
-      <div class="locked-content-body" style="display:grid; gap:20px;">
-        <!-- =================================================================
-         * БЛОК 2: НЕСТАНДАРТНИЙ ГРАВІТАЦІЙНО-МАГНІТНИЙ ДЕТЕКТОР НЕЙМОВІРНОСТІ
-         * ================================================================= -->
-        <section id="detector-section" class="card-sheet">
-          <div class="section-head">
-            <span class="kicker-label">Нестандартний вимір • Замість шкали</span>
-            <h2 class="section-title">Гравітаційно-магнітний детектор неймовірності</h2>
-            <p class="section-subtitle">
-              Води курсором чи пальцем над полем, щоб збурювати орбіту сердечок, або подавай імпульси захоплення понад 100%.
-            </p>
-          </div>
-
-          <div class="sub-panel">
-            <div class="panel-top-row">
-              <div>
-                <span class="kicker-label">Резонанс магнітного ядра</span>
-                <h3 class="font-official" style="font-size:24px; font-weight:700;">Поле захоплення першого місяця</h3>
-              </div>
-              <div class="detector-readout">
-                <span style="font-size:12px; font-weight:600; color:var(--text-muted);">Індекс:</span>
-                <span id="detectorIndexScore" class="detector-score">100%</span>
-              </div>
-            </div>
-
-            <div class="detector-canvas-frame">
-              <canvas id="gravityDetectorCanvas" class="detector-canvas" aria-label="Гравітаційно-магнітне поле сердечок"></canvas>
-            </div>
-
-            <div class="action-row">
-              <button id="sendImpulseBtn" type="button" class="btn-primary">
-                <span>⚡ Подати імпульс захоплення (+30%)</span>
-              </button>
-              <button id="overdriveCoreBtn" type="button" class="btn-secondary">
-                <span>💫 Пробити ліміт ядра</span>
-              </button>
-            </div>
-
-            <div id="detectorComplimentBox" class="compliment-flash-box">
-              Поле активне: рух у полі та імпульси захоплення викривляють орбіту сердечок і видають нові компліменти.
-            </div>
-          </div>
-        </section>
-
-        <!-- =================================================================
-         * БЛОК 3: ПОСТАНОВИ, БОНУСИ ТА МІНІ-ГРА «ЛОВИ ЛИШЕ ЧЕРВОНІ СЕРДЕЧКА»
-         * ================================================================= -->
-        <section id="decrees-section" class="card-sheet">
-          <div class="section-head">
-            <span class="kicker-label">Постанови бюро • Нагородний відділ та ігрова перерва</span>
-            <h2 class="section-title">Постанови місяця, бонуси та перерва на гру</h2>
-            <p class="section-subtitle">
-              Розкривай статті постанови, підтверджуй статус, видавай бонуси та відпочивай від читання у міні-грі з червоними сердечками.
-            </p>
-          </div>
-
-          <div class="decrees-list" id="decreesAccordionList"></div>
-
-          <!-- Генератор офіційних бонусів / компліментів -->
-          <div class="bonus-card">
-            <div class="panel-top-row">
-              <span id="bonusProtocolLabel" class="kicker-label">Бонус-протокол № 01-М1</span>
-              <span id="bonusIssuedCountBadge" class="badge-pill badge-peach">Видано бонусів: 0</span>
-            </div>
-            <p id="bonusQuoteText" class="bonus-quote">
-              «За перший місяць разом офіційно присуджується титул головної натхненниці теплих спогадів та щирих усмішок».
-            </p>
-            <div class="action-row">
-              <button id="generateBonusBtn" type="button" class="btn-primary">
-                <span>🎖️ Видати офіційний бонус за місяць</span>
-              </button>
-              <button id="copyBonusBtn" type="button" class="btn-secondary">
-                <span>📋 Скопіювати текст</span>
-              </button>
-            </div>
-          </div>
-
-          <!-- Міні-гра: Втомилась читати? Лови лише червоні сердечка! -->
-          <div class="sub-panel">
-            <div class="panel-top-row">
-              <div>
-                <span class="kicker-label">Офіційний дозвіл на перепочинок • Ціль: 12 червоних</span>
-                <h3 class="font-official" style="font-size:24px; font-weight:700;">
-                  Втомилась читати? Лови лише червоні сердечка!
-                </h3>
-              </div>
-              <span id="gameRestStampBadge" class="badge-pill">Перерва активна</span>
-            </div>
-
-            <p class="section-subtitle" style="font-size:13.5px;">
-              Керуй кошиком мишкою, пальцем або клавішами <strong>← / → / A / D</strong>. Зараховуються <strong>лише червоні сердечка</strong> — рожеві, персикові, кремові й золоті бюро не приймає!
-            </p>
-
-            <div class="game-stats-strip">
-              <div class="game-stat-box">
-                <span class="game-stat-label">Червоні сердечка</span>
-                <span id="redScoreValue" class="game-stat-value">0 / 12</span>
-              </div>
-              <div class="game-stat-box">
-                <span class="game-stat-label">Рекорд бюро</span>
-                <span id="redBestValue" class="game-stat-value">0</span>
-              </div>
-              <div class="game-stat-box">
-                <span class="game-stat-label">Стан гри</span>
-                <span id="redStatusValue" class="game-stat-value" style="font-size:19px; line-height:1.35;">Готово до старту</span>
-              </div>
-            </div>
-
-            <div class="red-game-stage">
-              <canvas id="redHeartsGameCanvas" class="red-game-canvas" aria-label="Міні-гра ловлі червоних сердечок"></canvas>
-            </div>
-
-            <div class="action-row">
-              <button id="startRedGameBtn" type="button" class="btn-primary">
-                <span>🧺 Старт гри</span>
-              </button>
-              <button id="pauseRedGameBtn" type="button" class="btn-secondary" disabled>
-                <span>⏸ Пауза</span>
-              </button>
-              <button id="restartRedGameBtn" type="button" class="btn-ghost">
-                <span>↺ Рестарт</span>
-              </button>
-            </div>
-
-            <div id="redGameFeedbackBox" class="game-feedback-banner">
-              Натисни «Старт гри» та злови 12 червоних сердечок у кошик, щоб оформити офіційний перепочинок від читання!
-            </div>
-          </div>
-        </section>
-
-        <!-- =================================================================
-         * БЛОК 4: СЕКРЕТНИЙ СЕЙФ СПОГАДІВ (КОД 0911) ТА ГАЛЕРЕЯ
-         * ================================================================= -->
-        <section id="vault-section" class="card-sheet">
-          <div class="section-head">
-            <span class="kicker-label">Секретний архів • Код доступу 0911</span>
-            <h2 class="section-title">Секретний сейф спогадів</h2>
-            <p class="section-subtitle">
-              Введи пароль <strong>0911</strong> у полі або кнопками, щоб відчинити сейф і переглянути галерею фотографій.
-            </p>
-          </div>
-
-          <div id="vaultLockedCabinet" class="vault-cabinet">
-            <div style="display:grid; justify-items:center; text-align:center; gap:6px;">
-              <span style="font-size:30px; line-height:1;" aria-hidden="true">🔐</span>
-              <span class="badge-pill">СЕЙФ ЗАКРИТО • КОД 0911</span>
-              <p class="section-subtitle" style="font-size:13px;">
-                Введи чотири цифри секретного коду
-              </p>
-            </div>
-
-            <label for="vaultPinInput" class="sr-only">Пароль сейфа</label>
-            <input
-              id="vaultPinInput"
-              type="password"
-              inputmode="numeric"
-              maxlength="4"
-              autocomplete="off"
-              placeholder="0911"
-              class="vault-input"
-            />
-
-            <div class="keypad-grid" role="group" aria-label="Цифрова клавіатура сейфа">
-              <button type="button" class="btn-ghost vault-digit-btn" data-digit="1">1</button>
-              <button type="button" class="btn-ghost vault-digit-btn" data-digit="2">2</button>
-              <button type="button" class="btn-ghost vault-digit-btn" data-digit="3">3</button>
-              <button type="button" class="btn-ghost vault-digit-btn" data-digit="4">4</button>
-              <button type="button" class="btn-ghost vault-digit-btn" data-digit="5">5</button>
-              <button type="button" class="btn-ghost vault-digit-btn" data-digit="6">6</button>
-              <button type="button" class="btn-ghost vault-digit-btn" data-digit="7">7</button>
-              <button type="button" class="btn-ghost vault-digit-btn" data-digit="8">8</button>
-              <button type="button" class="btn-ghost vault-digit-btn" data-digit="9">9</button>
-              <button type="button" id="vaultClearBtn" class="btn-secondary">Очистити</button>
-              <button type="button" class="btn-ghost vault-digit-btn" data-digit="0">0</button>
-              <button type="button" id="vaultBackspaceBtn" class="btn-secondary" aria-label="Видалити символ">⌫</button>
-            </div>
-
-            <button id="unlockVaultBtn" type="button" class="btn-primary" style="width:100%;">
-              <span>🔓 Відкрити сейф</span>
-            </button>
-
-            <p id="vaultFeedbackText" class="vault-feedback" role="alert" aria-live="polite"></p>
-          </div>
-
-          <div id="vaultGalleryPanel" class="vault-unlocked">
-            <div class="vault-open-banner">
-              <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap; min-width:0;">
-                <span style="font-size:22px;" aria-hidden="true">🗝️</span>
-                <div style="min-width:0;">
-                  <h3 class="font-official" style="font-size:23px; font-weight:700;">Сейф відчинено • Код 0911</h3>
-                  <p id="galleryCounterLabel" class="section-subtitle" style="font-size:13px;">Фото 1 з 3</p>
-                </div>
-              </div>
-              <div class="action-row">
-                <button id="galleryPrevBtn" type="button" class="btn-secondary" style="min-height:36px; padding:6px 12px; font-size:12px;">
-                  <span>← Назад</span>
-                </button>
-                <button id="galleryNextBtn" type="button" class="btn-primary" style="min-height:36px; padding:6px 12px; font-size:12px;">
-                  <span>Далі →</span>
-                </button>
-                <button id="lockVaultAgainBtn" type="button" class="btn-ghost" style="min-height:36px; padding:6px 12px; font-size:12px;">
-                  <span>🔒 Зачинити</span>
-                </button>
-              </div>
-            </div>
-
-            <div class="carousel-stage">
-              <div class="carousel-img-box">
-                <img id="galleryActiveImg" src="" alt="" />
-              </div>
-              <div class="carousel-caption-bar">
-                <span id="galleryDateTag" class="kicker-label"></span>
-                <p id="galleryCaptionText" style="font-weight:600; color:var(--text-main);"></p>
-              </div>
-            </div>
-
-            <div id="galleryThumbnailsGrid" class="thumbs-strip" aria-label="Мініатюри фотографій"></div>
-          </div>
-        </section>
-      </div>
-    </div>
-
-    <!-- ===================================================================
-     * БЛОК 5: СЕРДЕЧКО ВНИЗУ З ІНСТРУКЦІЄЮ ЗАВАНТАЖЕННЯ ФОТО
-     * =================================================================== -->
-    <footer class="footer-heart-section">
-      <button
-        id="bottomHeartGuideBtn"
-        type="button"
-        class="heart-guide-btn"
-        aria-label="Відкрити інструкцію завантаження фотографій"
-      >
-        <span aria-hidden="true">💗</span>
-      </button>
-      <button id="bottomHeartGuideLinkBtn" type="button" class="btn-secondary">
-        <span>📸 Як додати свої фото у сейф?</span>
-      </button>
-      <p class="section-subtitle" style="font-size:13px;">
-        Бюро Романтичного Протоколу та Щоденного Захоплення • 1 місяць разом
-      </p>
-    </footer>
+    </main>
   </div>
 
-  <!-- Модальне вікно інструкції додавання фото та швидкого тесту -->
-  <div
-    id="photoGuideModal"
-    class="modal-backdrop"
-    role="dialog"
-    aria-modal="true"
-    aria-labelledby="photoGuideTitle"
-  >
-    <div class="modal-dialog">
-      <div class="modal-header">
+  <!-- =====================================================================
+   * ПОПАП 1: ОБОВ'ЯЗКОВИЙ ПІДПИС
+   * ===================================================================== -->
+  <div id="popupSignature" class="popup-backdrop" role="dialog" aria-modal="true" aria-labelledby="popupSignatureTitle">
+    <div class="popup-dialog">
+      <div class="popup-header">
         <div>
-          <span class="kicker-label">Інструкція з наповнення архіву</span>
-          <h3 id="photoGuideTitle" class="font-official" style="font-size:26px; font-weight:700;">
-            Як додати свої фотографії у сейф спогадів
-          </h3>
+          <span class="kicker-label">Перший місяць разом</span>
+          <h2 id="popupSignatureTitle" class="font-official" style="font-size:28px; font-weight:700;">Твій підпис</h2>
         </div>
-        <button id="closePhotoGuideBtn" type="button" class="modal-close-btn" aria-label="Закрити інструкцію">
-          ✕
+        <button type="button" class="popup-close-btn" data-close-popup aria-label="Закрити попап">✕</button>
+      </div>
+
+      <p class="section-subtitle">
+        Намалюй свій підпис пальцем або мишкою, щоб відкрити решту розділів.
+      </p>
+
+      <div class="signature-canvas-box">
+        <canvas id="signatureCanvas" class="signature-canvas" aria-label="Полотно для підпису"></canvas>
+        <div class="signature-baseline" aria-hidden="true"></div>
+        <div id="signatureHintOverlay" class="signature-hint-overlay">
+          Підпишись тут ✍️
+        </div>
+      </div>
+
+      <div class="action-row">
+        <button id="certifySignatureBtn" type="button" class="btn-primary" disabled>
+          <span>✨ Підтвердити підпис</span>
+        </button>
+        <button id="clearSignatureBtn" type="button" class="btn-secondary">
+          <span>↺ Очистити</span>
         </button>
       </div>
+    </div>
+  </div>
 
-      <div class="sub-panel">
-        <h4 class="font-official" style="font-size:20px; font-weight:700;">1. Папка поруч із файлом та масив MEMORY_GALLERY_ITEMS</h4>
-        <p class="section-subtitle" style="font-size:13.5px;">
-          Створи папку <strong>photos</strong> поруч із цим HTML-файлом, поклади туди свої фото (наприклад, <code>01.jpg</code>, <code>02.jpg</code>) та вкажи шляхи і підписи у масиві <code>MEMORY_GALLERY_ITEMS</code> у коді:
-        </p>
-        <pre class="code-snippet"><code>const MEMORY_GALLERY_ITEMS = [
-  {
-    src: "photos/01.jpg",
-    caption: "Наш перший місяць разом — найніжніші моменти 💗",
-    date: "Місяць 01 • Спогад 01"
-  }
-];</code></pre>
+  <!-- =====================================================================
+   * ПОПАП 2: МАШИНА АНОМАЛЬНОГО ЗАХОПЛЕННЯ
+   * ===================================================================== -->
+  <div id="popupAnomaly" class="popup-backdrop" role="dialog" aria-modal="true" aria-labelledby="popupAnomalyTitle">
+    <div class="popup-dialog">
+      <div class="popup-header">
+        <div>
+          <span class="kicker-label">Теплий збій настрою</span>
+          <h2 id="popupAnomalyTitle" class="font-official" style="font-size:28px; font-weight:700;">Аномалія захоплення</h2>
+        </div>
+        <button type="button" class="popup-close-btn" data-close-popup aria-label="Закрити попап">✕</button>
       </div>
 
-      <div class="sub-panel">
-        <h4 class="font-official" style="font-size:20px; font-weight:700;">2. Або прямі посилання (URL) у полі src</h4>
-        <p class="section-subtitle" style="font-size:13.5px;">
-          Можна вказати посилання на фото (<code>https://...</code>), а у <code>caption</code> — власний теплий підпис.
+      <div id="anomalyBox" class="anomaly-box tone-peach">
+        <span id="anomalyMeta" class="kicker-label">ІМПУЛЬС #0</span>
+        <p id="anomalyQuote" class="anomaly-quote">
+          «Цей місяць пролетів так легко й тепло, що поруч із тобою хочеться усміхатися частіше».
+        </p>
+        <p id="anomalySubtext" class="section-subtitle" style="font-size:14px;">
+          Тисни кнопку нижче для нового тепленького імпульсу.
         </p>
       </div>
 
-      <div class="sub-panel" style="background:var(--bg-blush); border-color:var(--border-strong);">
-        <h4 class="font-official" style="font-size:20px; font-weight:700;">3. Швидкий тест підвантаження фото прямо в браузері</h4>
-        <p class="section-subtitle" style="font-size:13.5px;">
-          Обери фото зі свого пристрою, щоб миттєво перевірити їх у галереї цієї сесії (після оновлення сторінки підтягнеться масив із коду):
+      <div class="action-row">
+        <button id="fireAnomalyBtn" type="button" class="btn-primary">
+          <span>✨ Запустити імпульс</span>
+        </button>
+        <button type="button" class="btn-secondary" data-close-popup>
+          <span>Закрити</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+   * ПОПАП 3: ПРАВИЛА Й БОНУСИ (10 БОНУСІВ)
+   * ===================================================================== -->
+  <div id="popupDecrees" class="popup-backdrop" role="dialog" aria-modal="true" aria-labelledby="popupDecreesTitle">
+    <div class="popup-dialog">
+      <div class="popup-header">
+        <div>
+          <span class="kicker-label">Наш перший місяць</span>
+          <h2 id="popupDecreesTitle" class="font-official" style="font-size:28px; font-weight:700;">Правила й бонуси</h2>
+        </div>
+        <button type="button" class="popup-close-btn" data-close-popup aria-label="Закрити попап">✕</button>
+      </div>
+
+      <div id="decreesList" class="decrees-list"></div>
+
+      <div class="bonus-panel">
+        <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px;">
+          <span id="bonusActCode" class="kicker-label">Бонус #01 з 10</span>
+          <span id="bonusActCounter" class="badge-pill badge-peach">Відкрито: 0</span>
+        </div>
+        <p id="bonusActQuote" class="bonus-quote">
+          «Бонус №1: безліміт теплих обіймів і щирої підтримки в будь-який день».
         </p>
         <div class="action-row">
-          <label class="btn-primary" style="cursor:pointer;">
-            <span>🖼️ Обрати фото для тесту</span>
-            <input id="testPhotosInput" type="file" accept="image/*" multiple style="display:none;" />
-          </label>
-          <span id="testPhotosStatus" style="font-size:13px; font-weight:600; color:var(--text-main);"></span>
+          <button id="newBonusActBtn" type="button" class="btn-primary">
+            <span>🎁 Інший бонус</span>
+          </button>
+          <button id="copyBonusActBtn" type="button" class="btn-secondary">
+            <span>📋 Скопіювати</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+   * ПОПАП 4: МІНІ-ГРА «ЛОВИ ЛИШЕ ЧЕРВОНІ СЕРДЕЧКА!»
+   * ===================================================================== -->
+  <div id="popupGame" class="popup-backdrop" role="dialog" aria-modal="true" aria-labelledby="popupGameTitle">
+    <div class="popup-dialog">
+      <div class="popup-header">
+        <div>
+          <span class="kicker-label">Перерва від читання • Ціль: 12 червоних</span>
+          <h2 id="popupGameTitle" class="font-official" style="font-size:28px; font-weight:700;">Червоні сердечка</h2>
+        </div>
+        <button type="button" class="popup-close-btn" data-close-popup aria-label="Закрити попап">✕</button>
+      </div>
+
+      <p class="section-subtitle" style="font-size:14px;">
+        Ведіть кошик мишкою, пальцем або стрілками <strong>← / →</strong>. Зараховуються <strong>лише червоні сердечка</strong>.
+      </p>
+
+      <div class="game-metrics">
+        <div class="game-metric-card">
+          <span class="game-metric-label">Червоні</span>
+          <span id="gameScoreLabel" class="game-metric-val">0 / 12</span>
+        </div>
+        <div class="game-metric-card">
+          <span class="game-metric-label">Рекорд</span>
+          <span id="gameBestLabel" class="game-metric-val">0</span>
+        </div>
+        <div class="game-metric-card">
+          <span class="game-metric-label">Стан</span>
+          <span id="gameStateLabel" class="game-metric-val" style="font-size:18px; line-height:1.35;">Готово</span>
         </div>
       </div>
 
-      <div style="display:flex; justify-content:flex-end;">
-        <button id="donePhotoGuideBtn" type="button" class="btn-secondary">
-          <span>Зрозуміло</span>
+      <div class="red-game-box">
+        <canvas id="redHeartsGameCanvas" class="red-game-canvas" aria-label="Поле гри ловлі червоних сердечок"></canvas>
+      </div>
+
+      <div class="action-row">
+        <button id="startGameBtn" type="button" class="btn-primary">
+          <span>🧺 Старт</span>
         </button>
+        <button id="pauseGameBtn" type="button" class="btn-secondary" disabled>
+          <span>⏸ Пауза</span>
+        </button>
+        <button id="restartGameBtn" type="button" class="btn-ghost">
+          <span>↺ Рестарт</span>
+        </button>
+      </div>
+
+      <div id="gameMessageBox" class="game-status-msg">
+        Тисни «Старт» і збирай у кошик лише червоні сердечка ❤️
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+   * ПОПАП 5: СЕКРЕТНИЙ СЕЙФ (0911) ТА ЛИСТ ПІСЛЯ НЬОГО
+   * ===================================================================== -->
+  <div id="popupVault" class="popup-backdrop" role="dialog" aria-modal="true" aria-labelledby="popupVaultTitle">
+    <div class="popup-dialog">
+      <div class="popup-header">
+        <div>
+          <span class="kicker-label">Код 0911</span>
+          <h2 id="popupVaultTitle" class="font-official" style="font-size:28px; font-weight:700;">Сейф 0911</h2>
+        </div>
+        <button type="button" class="popup-close-btn" data-close-popup aria-label="Закрити попап">✕</button>
+      </div>
+
+      <!-- Екран введення коду 0911 -->
+      <div id="vaultLockView" class="vault-pin-box">
+        <div style="text-align:center; display:grid; gap:6px;">
+          <span style="font-size:30px; line-height:1;" aria-hidden="true">🔐</span>
+          <span class="badge-pill">КОД 0911</span>
+        </div>
+
+        <label for="vaultPinInput" class="sr-only">Пароль сейфа</label>
+        <input
+          id="vaultPinInput"
+          type="password"
+          inputmode="numeric"
+          maxlength="4"
+          autocomplete="off"
+          placeholder="0911"
+          class="vault-pin-input"
+        />
+
+        <div class="pin-keypad" role="group" aria-label="Цифрова клавіатура">
+          <button type="button" class="btn-ghost vault-num-btn" data-num="1">1</button>
+          <button type="button" class="btn-ghost vault-num-btn" data-num="2">2</button>
+          <button type="button" class="btn-ghost vault-num-btn" data-num="3">3</button>
+          <button type="button" class="btn-ghost vault-num-btn" data-num="4">4</button>
+          <button type="button" class="btn-ghost vault-num-btn" data-num="5">5</button>
+          <button type="button" class="btn-ghost vault-num-btn" data-num="6">6</button>
+          <button type="button" class="btn-ghost vault-num-btn" data-num="7">7</button>
+          <button type="button" class="btn-ghost vault-num-btn" data-num="8">8</button>
+          <button type="button" class="btn-ghost vault-num-btn" data-num="9">9</button>
+          <button type="button" id="vaultClearPinBtn" class="btn-secondary">Очистити</button>
+          <button type="button" class="btn-ghost vault-num-btn" data-num="0">0</button>
+          <button type="button" id="vaultDelPinBtn" class="btn-secondary" aria-label="Видалити цифру">⌫</button>
+        </div>
+
+        <button id="vaultSubmitPinBtn" type="button" class="btn-primary" style="width:100%;">
+          <span>🔓 Відкрити</span>
+        </button>
+
+        <p id="vaultErrorMsg" class="vault-err-text" role="alert" aria-live="polite"></p>
+      </div>
+
+      <!-- Сцена листа після відкриття сейфа 0911 -->
+      <div id="letterSceneStage" class="letter-scene-stage">
+        <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px;">
+          <span id="sceneStepLabel" class="kicker-label">Сейф 0911 відчинено</span>
+          <div class="action-row">
+            <button id="replayLetterSceneBtn" type="button" class="btn-secondary" style="min-height:36px; padding:6px 12px; font-size:12px;">
+              <span>↺ Ще раз</span>
+            </button>
+            <button id="lockVaultBtn" type="button" class="btn-ghost" style="min-height:36px; padding:6px 12px; font-size:12px;">
+              <span>🔒 Зачинити</span>
+            </button>
+          </div>
+        </div>
+
+        <div id="letterFireArena" class="letter-fire-arena">
+          <!-- Чорновий аркуш: набір літер по центру + «Ой, не те…» + загоряння -->
+          <div id="draftSheetCard" class="draft-sheet-card">
+            <div id="centerGibberishText" class="center-gibberish-text" aria-live="polite"></div>
+            <div id="oopsNotThatBadge" class="oops-not-that-badge">
+              😅 Ой, не те…
+            </div>
+          </div>
+
+          <!-- Полотно вогню, іскор, попелу та м'якого диму -->
+          <canvas id="fireEffectCanvas" class="fire-overlay-canvas" aria-hidden="true"></canvas>
+
+          <!-- Справжній лист подяки за перший місяць разом + сердечко -->
+          <div id="realThankYouLetter" class="real-thankyou-letter" aria-live="polite">
+            <div class="emerged-heart-icon" aria-hidden="true">❤️</div>
+            <h3 class="real-letter-title">Дякую тобі за цей місяць</h3>
+            <p class="real-letter-body">
+              Ти неймовірна, найпрекрасніша красотка. Дякую за кожну теплу мить, щиру усмішку й за те, що цей перший місяць вийшов таким особливим. Нехай далі буде ще більше щасливих днів разом! 💗✨
+            </p>
+            <button id="replayFromLetterBtn" type="button" class="btn-primary" style="margin-top:4px;">
+              <span>↺ Повторити</span>
+            </button>
+          </div>
+        </div>
       </div>
     </div>
   </div>
@@ -1667,61 +1459,14 @@
       'use strict';
 
       /* =================================================================
-       * МАСИВ ФОТОГРАФІЙ ДЛЯ СЕКРЕТНОГО СЕЙФА (КОД 0911)
-       * Замініть `src` на шляхи до ваших фото (наприклад, "photos/01.jpg"
-       * або посилання) та оновіть `caption` і `date` під кожен спогад.
-       * ================================================================= */
-      function buildPlaceholderSvg(code, heading, subline, c1, c2) {
-        const svg = `
-          <svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600">
-            <defs>
-              <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop offset="0%" stop-color="${c1}" />
-                <stop offset="100%" stop-color="${c2}" />
-              </linearGradient>
-            </defs>
-            <rect width="960" height="600" fill="url(#g)" />
-            <rect x="34" y="34" width="892" height="532" rx="24" fill="none" stroke="#B77464" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="10 8" />
-            <circle cx="480" cy="212" r="74" fill="#FFFDFC" fill-opacity="0.72" />
-            <path d="M480 247 C480 247 432 216 432 182 C432 166 445 154 460 154 C470 154 476 160 480 167 C484 160 490 154 500 154 C515 154 528 166 528 182 C528 216 480 247 480 247 Z" fill="#B77464" />
-            <text x="480" y="332" text-anchor="middle" font-family="Georgia, serif" font-size="38" font-weight="bold" fill="#3E272B">${code} • ${heading}</text>
-            <text x="480" y="378" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#6F5156">${subline}</text>
-            <text x="480" y="492" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#B77464">Приклад-плейсхолдер • Додайте своє фото у MEMORY_GALLERY_ITEMS</text>
-          </svg>
-        `.trim();
-        return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
-      }
-
-      const MEMORY_GALLERY_ITEMS = [
-        {
-          src: buildPlaceholderSvg('01', 'Перший місяць', 'Найтепліший старт нашої історії', '#F7DCE0', '#F3C6B8'),
-          caption: 'Спогад №01: наш перший місяць разом, наповнений ніжністю, увагою та теплими моментами 💗',
-          date: '1 місяць разом • Кадр 01'
-        },
-        {
-          src: buildPlaceholderSvg('02', 'Щирі усмішки', 'Митті, коли поруч стає світліше', '#F3C6B8', '#EBC3C9'),
-          caption: 'Спогад №02: ті самі усмішки й розмови, після яких на душі завжди легко і затишно ✨',
-          date: '1 місяць разом • Кадр 02'
-        },
-        {
-          src: buildPlaceholderSvg('03', 'Особливе тепло', 'Маленькі радості кожного дня', '#EBC3C9', '#F7DCE0'),
-          caption: 'Спогад №03: ще один теплий спогад у скарбничку наших перших тридцяти днів 🌸',
-          date: '1 місяць разом • Кадр 03'
-        }
-      ];
-
-      let activeGalleryList = MEMORY_GALLERY_ITEMS.slice();
-      let activeSlideIndex = 0;
-
-      /* =================================================================
        * СПОВІЩЕННЯ (TOAST) ТА ВИЛІТАЮЧІ СЕРДЕЧКА ПРИ НАТИСКАННЯХ
        * ================================================================= */
       const toastEl = document.getElementById('toastBanner');
       let toastTimer = null;
 
-      function showToast(message) {
+      function showToast(msg) {
         if (!toastEl) return;
-        toastEl.textContent = message;
+        toastEl.textContent = msg;
         toastEl.classList.add('is-visible');
         clearTimeout(toastTimer);
         toastTimer = setTimeout(() => {
@@ -1729,32 +1474,32 @@
         }, 2500);
       }
 
-      const popHearts = ['💗', '💖', '💕', '🌸', '✨'];
+      const popEmojis = ['💗', '💖', '💕', '🌸', '✨'];
 
       function spawnClickHearts(x, y, amount = 4) {
         if (typeof x !== 'number' || typeof y !== 'number' || Number.isNaN(x) || Number.isNaN(y)) return;
         for (let i = 0; i < amount; i++) {
-          const span = document.createElement('span');
-          span.className = 'click-heart-pop';
-          span.textContent = popHearts[Math.floor(Math.random() * popHearts.length)];
-          span.style.left = `${x}px`;
-          span.style.top = `${y}px`;
-          span.style.setProperty('--dx', `${((Math.random() - 0.5) * 70).toFixed(0)}px`);
-          span.style.setProperty('--r0', `${((Math.random() - 0.5) * 24).toFixed(0)}deg`);
-          span.style.setProperty('--r1', `${((Math.random() - 0.5) * 36).toFixed(0)}deg`);
-          document.body.appendChild(span);
-          setTimeout(() => span.remove(), 930);
+          const el = document.createElement('span');
+          el.className = 'click-heart-pop';
+          el.textContent = popEmojis[Math.floor(Math.random() * popEmojis.length)];
+          el.style.left = `${x}px`;
+          el.style.top = `${y}px`;
+          el.style.setProperty('--dx', `${((Math.random() - 0.5) * 68).toFixed(0)}px`);
+          el.style.setProperty('--r0', `${((Math.random() - 0.5) * 22).toFixed(0)}deg`);
+          el.style.setProperty('--r1', `${((Math.random() - 0.5) * 34).toFixed(0)}deg`);
+          document.body.appendChild(el);
+          setTimeout(() => el.remove(), 910);
         }
       }
 
       document.addEventListener('click', (e) => {
-        if (e.target.closest('button, a')) {
+        if (e.target.closest('button')) {
           spawnClickHearts(e.clientX, e.clientY, 4);
         }
       });
 
       /* =================================================================
-       * ФОНОВІ ПЛАВАЮЧІ СЕРДЕЧКА ТА САЛЮТ СЕРДЕЧОК / КОНФЕТІ
+       * ФОНОВІ ПЛАВАЮЧІ СЕРДЕЧКА ТА САЛЮТ СЕРДЕЧОК
        * ================================================================= */
       const bgCanvas = document.getElementById('floatingHeartsCanvas');
       const bgCtx = bgCanvas ? bgCanvas.getContext('2d') : null;
@@ -1762,15 +1507,15 @@
       const fxCtx = fxCanvas ? fxCanvas.getContext('2d') : null;
 
       let bgHearts = [];
-      let fxItems = [];
-      let fxRunning = false;
+      let fxParticles = [];
+      let fxAnimRunning = false;
 
-      function drawHeart(ctx, x, y, size, angle) {
+      function drawHeartShape(ctx, x, y, size, angle) {
         ctx.save();
         ctx.translate(x, y);
         ctx.rotate(angle);
-        const scale = size / 16;
-        ctx.scale(scale, scale);
+        const s = size / 16;
+        ctx.scale(s, s);
         ctx.beginPath();
         ctx.moveTo(0, 5);
         ctx.bezierCurveTo(0, 2.5, -4.5, -2.5, -9, 1);
@@ -1793,16 +1538,16 @@
 
         const total = w < 600 ? 14 : 24;
         const colors = [
-          'rgba(235, 195, 201, 0.48)',
-          'rgba(243, 198, 184, 0.45)',
-          'rgba(200, 138, 122, 0.24)'
+          'rgba(236, 195, 202, 0.5)',
+          'rgba(244, 197, 182, 0.45)',
+          'rgba(196, 130, 114, 0.24)'
         ];
 
         bgHearts = Array.from({ length: total }, () => ({
           x: Math.random() * w,
           y: Math.random() * h,
           size: 10 + Math.random() * 11,
-          vy: 0.25 + Math.random() * 0.42,
+          vy: 0.24 + Math.random() * 0.4,
           swayAmp: 7 + Math.random() * 12,
           swaySpeed: 0.005 + Math.random() * 0.01,
           phase: Math.random() * Math.PI * 2,
@@ -1825,7 +1570,7 @@
             item.x = Math.random() * w;
           }
           bgCtx.fillStyle = item.color;
-          drawHeart(bgCtx, item.x + Math.sin(item.phase) * item.swayAmp, item.y, item.size, item.angle);
+          drawHeartShape(bgCtx, item.x + Math.sin(item.phase) * item.swayAmp, item.y, item.size, item.angle);
         }
         requestAnimationFrame(stepBgHearts);
       }
@@ -1843,14 +1588,14 @@
       function launchHeartSalute(x, y, count = 56) {
         if (!fxCanvas || !fxCtx) return;
         const w = document.documentElement.clientWidth || window.innerWidth;
-        const palette = ['#C88A7A', '#B77464', '#F7DCE0', '#F3C6B8', '#EBC3C9'];
+        const palette = ['#C48272', '#9E5A4B', '#F8DCE1', '#F4C5B6', '#ECC3CA'];
         const ox = typeof x === 'number' && !Number.isNaN(x) && x > 0 ? x : w * 0.5;
-        const oy = typeof y === 'number' && !Number.isNaN(y) && y > 0 ? y : window.innerHeight * 0.42;
+        const oy = typeof y === 'number' && !Number.isNaN(y) && y > 0 ? y : window.innerHeight * 0.45;
 
         for (let i = 0; i < count; i++) {
           const ang = Math.random() * Math.PI * 2;
-          const spd = 2.2 + Math.random() * 6.5;
-          fxItems.push({
+          const spd = 2.2 + Math.random() * 6.4;
+          fxParticles.push({
             x: ox,
             y: oy,
             vx: Math.cos(ang) * spd,
@@ -1867,20 +1612,20 @@
           });
         }
 
-        if (!fxRunning) {
-          fxRunning = true;
-          requestAnimationFrame(stepFxItems);
+        if (!fxAnimRunning) {
+          fxAnimRunning = true;
+          requestAnimationFrame(stepFxParticles);
         }
       }
 
-      function stepFxItems() {
+      function stepFxParticles() {
         if (!fxCanvas || !fxCtx) return;
         const w = document.documentElement.clientWidth || window.innerWidth;
         const h = window.innerHeight;
         fxCtx.clearRect(0, 0, w, h);
-        fxItems = fxItems.filter((p) => p.alpha > 0.02);
+        fxParticles = fxParticles.filter((p) => p.alpha > 0.02);
 
-        for (const p of fxItems) {
+        for (const p of fxParticles) {
           p.vx *= p.drag;
           p.vy = p.vy * p.drag + p.g;
           p.x += p.vx;
@@ -1892,7 +1637,7 @@
           fxCtx.globalAlpha = Math.max(0, p.alpha);
           fxCtx.fillStyle = p.color;
           if (p.isHeart) {
-            drawHeart(fxCtx, p.x, p.y, p.size, p.rot);
+            drawHeartShape(fxCtx, p.x, p.y, p.size, p.rot);
           } else {
             fxCtx.translate(p.x, p.y);
             fxCtx.rotate(p.rot);
@@ -1901,54 +1646,109 @@
           fxCtx.restore();
         }
 
-        if (fxItems.length > 0) {
-          requestAnimationFrame(stepFxItems);
+        if (fxParticles.length > 0) {
+          requestAnimationFrame(stepFxParticles);
         } else {
-          fxRunning = false;
+          fxAnimRunning = false;
           fxCtx.clearRect(0, 0, w, h);
         }
       }
 
       /* =================================================================
-       * БЛОК 1: ОФІЦІЙНА ЗАЯВА №01 ТА ПІДПИС ДЛЯ ЗНЯТТЯ ПЛОМБИ
+       * КЕРУВАННЯ ПОПАПАМИ (ВІДКРИТТЯ, КНОПКА ЗАКРИТТЯ, ФОН, ESC)
        * ================================================================= */
-      const actDateLabel = document.getElementById('actDateLabel');
-      if (actDateLabel) {
-        actDateLabel.textContent = new Date().toLocaleDateString('uk-UA', {
-          day: '2-digit',
-          month: 'long',
-          year: 'numeric'
-        });
+      let activePopupEl = null;
+
+      function openPopup(popupId) {
+        const popup = document.getElementById(popupId);
+        if (!popup) return;
+        activePopupEl = popup;
+        popup.classList.add('is-open');
+        document.body.classList.add('modal-open');
+
+        if (popupId === 'popupSignature') {
+          setTimeout(resizeSignatureCanvas, 30);
+        } else if (popupId === 'popupGame') {
+          setTimeout(resizeGameCanvas, 30);
+        } else if (popupId === 'popupVault') {
+          setTimeout(resizeFireCanvas, 30);
+        }
       }
 
+      function closePopup(popup) {
+        if (!popup) return;
+        popup.classList.remove('is-open');
+        if (activePopupEl === popup) {
+          activePopupEl = null;
+        }
+        const anyOpen = document.querySelector('.popup-backdrop.is-open');
+        if (!anyOpen) {
+          document.body.classList.remove('modal-open');
+        }
+      }
+
+      document.querySelectorAll('[data-open-popup]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          if (btn.disabled) {
+            showToast('Спочатку залиш свій підпис ✍️');
+            return;
+          }
+          const targetId = btn.getAttribute('data-open-popup');
+          openPopup(targetId);
+        });
+      });
+
+      document.querySelectorAll('[data-close-popup]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const popup = btn.closest('.popup-backdrop');
+          closePopup(popup);
+        });
+      });
+
+      document.querySelectorAll('.popup-backdrop').forEach((backdrop) => {
+        backdrop.addEventListener('click', (e) => {
+          if (e.target === backdrop) {
+            closePopup(backdrop);
+          }
+        });
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && activePopupEl) {
+          closePopup(activePopupEl);
+        }
+      });
+
+      /* =================================================================
+       * ПОПАП 1: ОБОВ'ЯЗКОВИЙ ПІДПИС
+       * ================================================================= */
       const sigCanvas = document.getElementById('signatureCanvas');
       const sigCtx = sigCanvas ? sigCanvas.getContext('2d') : null;
       const sigHintOverlay = document.getElementById('signatureHintOverlay');
       const certifySignatureBtn = document.getElementById('certifySignatureBtn');
       const clearSignatureBtn = document.getElementById('clearSignatureBtn');
-      const signatureStateBadge = document.getElementById('signatureStateBadge');
-      const imprintedSealPanel = document.getElementById('imprintedSealPanel');
-      const imprintedSignatureImg = document.getElementById('imprintedSignatureImg');
-      const imprintedTimestampText = document.getElementById('imprintedTimestampText');
-      const waxSealBadge = document.getElementById('waxSealBadge');
-      const sealedStage = document.getElementById('sealedStage');
+      const sealStatusChip = document.getElementById('sealStatusChip');
+      const certifiedSummaryBanner = document.getElementById('certifiedSummaryBanner');
+      const summarySignatureImg = document.getElementById('summarySignatureImg');
+      const summaryTimestamp = document.getElementById('summaryTimestamp');
+      const gatedBtns = document.querySelectorAll('.gated-popup-btn');
 
-      let isDrawingSig = false;
-      let hasSignedStroke = false;
-      let sigLastX = 0;
-      let sigLastY = 0;
+      let sigDrawing = false;
+      let sigHasStroke = false;
+      let sigPrevX = 0;
+      let sigPrevY = 0;
 
       function resizeSignatureCanvas() {
         if (!sigCanvas || !sigCtx) return;
         const rect = sigCanvas.getBoundingClientRect();
         if (rect.width <= 0 || rect.height <= 0) return;
 
-        let snapshot = null;
-        if (hasSignedStroke && sigCanvas.width > 0 && sigCanvas.height > 0) {
-          snapshot = document.createElement('canvas');
-          snapshot.width = sigCanvas.width;
-          snapshot.height = sigCanvas.height;
-          snapshot.getContext('2d').drawImage(sigCanvas, 0, 0);
+        let saved = null;
+        if (sigHasStroke && sigCanvas.width > 0 && sigCanvas.height > 0) {
+          saved = document.createElement('canvas');
+          saved.width = sigCanvas.width;
+          saved.height = sigCanvas.height;
+          saved.getContext('2d').drawImage(sigCanvas, 0, 0);
         }
 
         const dpr = Math.min(window.devicePixelRatio || 1, 2);
@@ -1957,437 +1757,270 @@
         sigCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
         sigCtx.lineCap = 'round';
         sigCtx.lineJoin = 'round';
-        sigCtx.strokeStyle = '#3E272B';
+        sigCtx.strokeStyle = '#2D181C';
         sigCtx.lineWidth = 3;
 
-        if (snapshot) {
-          sigCtx.drawImage(snapshot, 0, 0, rect.width, rect.height);
+        if (saved) {
+          sigCtx.drawImage(saved, 0, 0, rect.width, rect.height);
         }
       }
 
-      function getCanvasPoint(e, canvas) {
-        const rect = canvas.getBoundingClientRect();
-        const clientX = e.touches && e.touches[0] ? e.touches[0].clientX : e.clientX;
-        const clientY = e.touches && e.touches[0] ? e.touches[0].clientY : e.clientY;
-        return {
-          x: clientX - rect.left,
-          y: clientY - rect.top
-        };
+      function getSigCoords(e) {
+        const rect = sigCanvas.getBoundingClientRect();
+        const cx = e.touches && e.touches[0] ? e.touches[0].clientX : e.clientX;
+        const cy = e.touches && e.touches[0] ? e.touches[0].clientY : e.clientY;
+        return { x: cx - rect.left, y: cy - rect.top };
       }
 
-      function markSignatureActive() {
-        hasSignedStroke = true;
-        if (sigHintOverlay) sigHintOverlay.classList.add('is-hidden');
-        if (certifySignatureBtn) certifySignatureBtn.disabled = false;
-        if (signatureStateBadge) signatureStateBadge.textContent = 'Підпис нанесено';
-      }
-
-      function startSigStroke(e) {
+      function onSigStart(e) {
         if (!sigCanvas || !sigCtx) return;
         e.preventDefault();
-        isDrawingSig = true;
-        const pt = getCanvasPoint(e, sigCanvas);
-        sigLastX = pt.x;
-        sigLastY = pt.y;
+        sigDrawing = true;
+        const pt = getSigCoords(e);
+        sigPrevX = pt.x;
+        sigPrevY = pt.y;
         sigCtx.beginPath();
-        sigCtx.moveTo(pt.x, pt.y);
         sigCtx.arc(pt.x, pt.y, 1.5, 0, Math.PI * 2);
-        sigCtx.fillStyle = '#3E272B';
+        sigCtx.fillStyle = '#2D181C';
         sigCtx.fill();
-        markSignatureActive();
+        sigHasStroke = true;
+        if (sigHintOverlay) sigHintOverlay.classList.add('is-hidden');
+        if (certifySignatureBtn) certifySignatureBtn.disabled = false;
       }
 
-      function moveSigStroke(e) {
-        if (!isDrawingSig || !sigCanvas || !sigCtx) return;
+      function onSigMove(e) {
+        if (!sigDrawing || !sigCanvas || !sigCtx) return;
         e.preventDefault();
-        const pt = getCanvasPoint(e, sigCanvas);
+        const pt = getSigCoords(e);
         sigCtx.beginPath();
-        sigCtx.moveTo(sigLastX, sigLastY);
+        sigCtx.moveTo(sigPrevX, sigPrevY);
         sigCtx.lineTo(pt.x, pt.y);
         sigCtx.stroke();
-        sigLastX = pt.x;
-        sigLastY = pt.y;
+        sigPrevX = pt.x;
+        sigPrevY = pt.y;
       }
 
-      function endSigStroke() {
-        isDrawingSig = false;
+      function onSigEnd() {
+        sigDrawing = false;
       }
 
       if (sigCanvas) {
-        sigCanvas.addEventListener('mousedown', startSigStroke);
-        window.addEventListener('mousemove', moveSigStroke);
-        window.addEventListener('mouseup', endSigStroke);
-
-        sigCanvas.addEventListener('touchstart', startSigStroke, { passive: false });
-        window.addEventListener('touchmove', moveSigStroke, { passive: false });
-        window.addEventListener('touchend', endSigStroke);
+        sigCanvas.addEventListener('mousedown', onSigStart);
+        window.addEventListener('mousemove', onSigMove);
+        window.addEventListener('mouseup', onSigEnd);
+        sigCanvas.addEventListener('touchstart', onSigStart, { passive: false });
+        window.addEventListener('touchmove', onSigMove, { passive: false });
+        window.addEventListener('touchend', onSigEnd);
       }
 
       if (clearSignatureBtn && sigCanvas && sigCtx) {
         clearSignatureBtn.addEventListener('click', () => {
           const rect = sigCanvas.getBoundingClientRect();
           sigCtx.clearRect(0, 0, rect.width, rect.height);
-          hasSignedStroke = false;
+          sigHasStroke = false;
           if (sigHintOverlay) sigHintOverlay.classList.remove('is-hidden');
           if (certifySignatureBtn) certifySignatureBtn.disabled = true;
-          if (signatureStateBadge) signatureStateBadge.textContent = 'Очікує підпису';
-          showToast('Полотно підпису очищено');
+          showToast('Полотно очищено');
         });
       }
 
       if (certifySignatureBtn && sigCanvas) {
         certifySignatureBtn.addEventListener('click', (e) => {
-          if (!hasSignedStroke) {
-            showToast('Спочатку залиш підпис на полотні ✍️');
-            return;
-          }
-
-          const dataUrl = sigCanvas.toDataURL('image/png');
-          if (imprintedSignatureImg) imprintedSignatureImg.src = dataUrl;
-          if (imprintedTimestampText) {
-            const stampTime = new Date().toLocaleString('uk-UA', {
+          if (!sigHasStroke) return;
+          const imgData = sigCanvas.toDataURL('image/png');
+          if (summarySignatureImg) summarySignatureImg.src = imgData;
+          if (summaryTimestamp) {
+            const nowStr = new Date().toLocaleString('uk-UA', {
               day: '2-digit',
               month: '2-digit',
               year: 'numeric',
               hour: '2-digit',
               minute: '2-digit'
             });
-            imprintedTimestampText.textContent = `Зафіксовано ${stampTime} • Печатка «1 МІСЯЦЬ РАЗОМ» активована`;
+            summaryTimestamp.textContent = `Підписано ${nowStr} • 1 місяць разом`;
           }
+          if (certifiedSummaryBanner) certifiedSummaryBanner.classList.add('is-visible');
+          if (sealStatusChip) {
+            sealStatusChip.textContent = '✓ Готово';
+            sealStatusChip.classList.add('badge-done');
+          }
+          gatedBtns.forEach((btn) => {
+            btn.disabled = false;
+          });
 
-          if (imprintedSealPanel) imprintedSealPanel.classList.add('is-visible');
-          if (waxSealBadge) {
-            waxSealBadge.classList.remove('stamp-drop');
-            void waxSealBadge.offsetWidth;
-            waxSealBadge.classList.add('stamp-drop');
-          }
-
-          if (sealedStage) {
-            sealedStage.classList.remove('is-locked');
-          }
-          if (signatureStateBadge) {
-            signatureStateBadge.textContent = 'Засвідчено ✓';
-          }
-
-          resizeDetectorCanvas();
-          resizeRedGameCanvas();
+          const popup = document.getElementById('popupSignature');
+          closePopup(popup);
           launchHeartSalute(e.clientX, e.clientY, 64);
-          showToast('Підпис впечатано! Пломбу знято, розділи відкрито 💖');
+          showToast('Підпис збережено! Усі розділи відкрито 💖');
         });
       }
 
       /* =================================================================
-       * БЛОК 2: НЕСТАНДАРТНИЙ ГРАВІТАЦІЙНО-МАГНІТНИЙ ДЕТЕКТОР НЕЙМОВІРНОСТІ
+       * ПОПАП 2: МАШИНА АНОМАЛЬНОГО ЗАХОПЛЕННЯ
        * ================================================================= */
-      const detCanvas = document.getElementById('gravityDetectorCanvas');
-      const detCtx = detCanvas ? detCanvas.getContext('2d') : null;
-      const detectorIndexScore = document.getElementById('detectorIndexScore');
-      const sendImpulseBtn = document.getElementById('sendImpulseBtn');
-      const overdriveCoreBtn = document.getElementById('overdriveCoreBtn');
-      const detectorComplimentBox = document.getElementById('detectorComplimentBox');
+      const anomalyBox = document.getElementById('anomalyBox');
+      const anomalyMeta = document.getElementById('anomalyMeta');
+      const anomalyQuote = document.getElementById('anomalyQuote');
+      const anomalySubtext = document.getElementById('anomalySubtext');
+      const fireAnomalyBtn = document.getElementById('fireAnomalyBtn');
 
-      let detWidth = 600;
-      let detHeight = 220;
-      let detectorScore = 100;
-      let isOverdrive = false;
-      let corePulse = 0;
-      let pointerPos = { x: null, y: null, active: false };
-      let orbitHearts = [];
-
-      const DETECTOR_COMPLIMENTS = [
-        '💫 Резонанс зафіксовано: твоя ніжність задає найтепліший ритм цього першого місяця.',
-        '✨ Магнітний відгук: поруч із тобою навіть звичайний день наповнюється світлом і легкістю.',
-        '💗 Імпульс захоплення: неймовірна, прекрасна і справді особлива — індекс стабільно росте.',
-        '🌸 Вихід за межі норми: дякую за кожну усмішку, слово і спільний момент за цей місяць разом!'
-      ];
-      let lastDetCompIdx = -1;
-
-      function createOrbitHearts() {
-        orbitHearts = Array.from({ length: 16 }, (_, i) => {
-          const angle = (i / 16) * Math.PI * 2;
-          const radiusX = Math.min(44 + (i % 4) * 28, Math.max(40, detWidth * 0.36));
-          const radiusY = Math.min(22 + (i % 3) * 16, Math.max(24, detHeight * 0.34));
-          return {
-            angle,
-            speed: (0.011 + (i % 5) * 0.0025) * (i % 2 === 0 ? 1 : -1),
-            radiusX,
-            radiusY,
-            x: detWidth * 0.5 + Math.cos(angle) * radiusX,
-            y: detHeight * 0.5 + Math.sin(angle) * radiusY,
-            size: 12 + (i % 4) * 2.5,
-            color: i % 2 === 0 ? '#B77464' : '#C88A7A'
-          };
-        });
-      }
-
-      function resizeDetectorCanvas() {
-        if (!detCanvas || !detCtx) return;
-        const rect = detCanvas.getBoundingClientRect();
-        if (rect.width <= 0 || rect.height <= 0) return;
-        detWidth = rect.width;
-        detHeight = rect.height;
-        const dpr = Math.min(window.devicePixelRatio || 1, 2);
-        detCanvas.width = Math.floor(detWidth * dpr);
-        detCanvas.height = Math.floor(detHeight * dpr);
-        detCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
-        createOrbitHearts();
-      }
-
-      function updateDetectorScoreDisplay() {
-        if (!detectorIndexScore) return;
-        detectorIndexScore.textContent = isOverdrive ? '∞%' : `${detectorScore}%`;
-      }
-
-      function triggerDetectorCompliment() {
-        if (!detectorComplimentBox) return;
-        let idx = Math.floor(Math.random() * DETECTOR_COMPLIMENTS.length);
-        if (idx === lastDetCompIdx && DETECTOR_COMPLIMENTS.length > 1) {
-          idx = (idx + 1) % DETECTOR_COMPLIMENTS.length;
-        }
-        lastDetCompIdx = idx;
-        detectorComplimentBox.textContent = DETECTOR_COMPLIMENTS[idx];
-      }
-
-      function stepDetectorField() {
-        if (detCanvas && detCtx && detWidth > 0 && detHeight > 0) {
-          detCtx.clearRect(0, 0, detWidth, detHeight);
-          const cx = detWidth * 0.5;
-          const cy = detHeight * 0.5;
-          const maxRx = Math.max(36, detWidth * 0.42);
-          const maxRy = Math.max(24, detHeight * 0.38);
-
-          corePulse *= 0.94;
-          const energyScale = isOverdrive ? 1.35 : Math.min(1.35, detectorScore / 100);
-          const coreRadius = Math.min(28, 20 + corePulse * 12 + (isOverdrive ? 4 : 0));
-
-          for (let ring = 1; ring <= 3; ring++) {
-            detCtx.beginPath();
-            detCtx.ellipse(
-              cx,
-              cy,
-              Math.min(maxRx, coreRadius + ring * 22),
-              Math.min(maxRy, (coreRadius + ring * 22) * 0.56),
-              0,
-              0,
-              Math.PI * 2
-            );
-            detCtx.strokeStyle = `rgba(183, 116, 100, ${0.28 / ring})`;
-            detCtx.lineWidth = 1.4;
-            detCtx.stroke();
-          }
-
-          detCtx.fillStyle = isOverdrive ? '#B77464' : '#C88A7A';
-          drawHeart(detCtx, cx, cy, coreRadius * 1.12, Math.sin(corePulse * 6) * 0.12);
-
-          for (const hItem of orbitHearts) {
-            hItem.angle += hItem.speed * energyScale;
-            let tx = cx + Math.cos(hItem.angle) * Math.min(maxRx, hItem.radiusX * Math.min(1.2, energyScale));
-            let ty = cy + Math.sin(hItem.angle) * Math.min(maxRy, hItem.radiusY * Math.min(1.2, energyScale));
-
-            if (pointerPos.active && pointerPos.x !== null && pointerPos.y !== null) {
-              const dx = pointerPos.x - tx;
-              const dy = pointerPos.y - ty;
-              const dist = Math.hypot(dx, dy) || 1;
-              if (dist < 110) {
-                const pull = (1 - dist / 110) * 20;
-                tx += (dx / dist) * pull;
-                ty += (dy / dist) * pull;
-              }
-            }
-
-            tx = Math.max(18, Math.min(detWidth - 18, tx));
-            ty = Math.max(18, Math.min(detHeight - 18, ty));
-
-            hItem.x += (tx - hItem.x) * 0.14;
-            hItem.y += (ty - hItem.y) * 0.14;
-
-            detCtx.fillStyle = hItem.color;
-            drawHeart(detCtx, hItem.x, hItem.y, hItem.size, Math.cos(hItem.angle) * 0.28);
-          }
-        }
-        requestAnimationFrame(stepDetectorField);
-      }
-
-      if (detCanvas) {
-        detCanvas.addEventListener('mousemove', (e) => {
-          const rect = detCanvas.getBoundingClientRect();
-          pointerPos = { x: e.clientX - rect.left, y: e.clientY - rect.top, active: true };
-        });
-        detCanvas.addEventListener('mouseleave', () => {
-          pointerPos.active = false;
-        });
-        detCanvas.addEventListener('touchmove', (e) => {
-          if (!e.touches || !e.touches[0]) return;
-          const rect = detCanvas.getBoundingClientRect();
-          pointerPos = {
-            x: e.touches[0].clientX - rect.left,
-            y: e.touches[0].clientY - rect.top,
-            active: true
-          };
-        }, { passive: true });
-        detCanvas.addEventListener('touchend', () => {
-          pointerPos.active = false;
-        });
-        detCanvas.addEventListener('click', (e) => {
-          corePulse = 1;
-          if (!isOverdrive) {
-            detectorScore += 10;
-            updateDetectorScoreDisplay();
-          }
-          triggerDetectorCompliment();
-          launchHeartSalute(e.clientX, e.clientY, 24);
-        });
-      }
-
-      if (sendImpulseBtn) {
-        sendImpulseBtn.addEventListener('click', (e) => {
-          isOverdrive = false;
-          detectorScore += 30;
-          corePulse = 1.25;
-          updateDetectorScoreDisplay();
-          triggerDetectorCompliment();
-          launchHeartSalute(e.clientX, e.clientY, 36);
-          showToast(`Імпульс подано • Індекс захоплення: ${detectorScore}% ⚡💗`);
-        });
-      }
-
-      if (overdriveCoreBtn) {
-        overdriveCoreBtn.addEventListener('click', (e) => {
-          isOverdrive = true;
-          corePulse = 1.5;
-          updateDetectorScoreDisplay();
-          triggerDetectorCompliment();
-          launchHeartSalute(e.clientX, e.clientY, 60);
-          showToast('Ліміт магнітного ядра пробито: ∞% 💫');
-        });
-      }
-
-      /* =================================================================
-       * БЛОК 3: ПОСТАНОВИ З ПЕРЕМИКАЧЕМ СТАТУСУ ТА БОНУСИ
-       * ================================================================= */
-      const DECREES_LIST = [
+      const ANOMALIES = [
         {
-          code: 'Постанова №1',
-          heading: 'Про визнання першого місяця видатним періодом тепла і радості',
-          body: 'Перший місяць разом офіційно зараховується до категорії особливих подій з найвищим коефіцієнтом щирості, уваги та приємних емоцій.',
-          confirmed: true
+          tone: 'tone-peach',
+          quote: '«За цей перший місяць навіть звичайні вечори почали здаватися теплішими»',
+          sub: 'Дякую за твою легкість і щирі усмішки.'
         },
         {
-          code: 'Постанова №2',
-          heading: 'Про пріоритет гарного настрою та теплих слів',
-          body: 'У будь-яку погоду і в будь-який день діє режим підтримки, добрих слів і маленьких приводів усміхнутися.',
-          confirmed: false
+          tone: 'tone-powder',
+          quote: '«Твоя чарівність діє краще за будь-який антистрес у світі»',
+          sub: 'Поруч із тобою завжди якось по-особливому затишно.'
         },
         {
-          code: 'Постанова №3',
-          heading: 'Про збереження кожного спільного спогаду',
-          body: 'Усі теплі розмови, прогулянки та моменти цього місяця закріплюються у нашому таємному архіві безстроково.',
-          confirmed: false
+          tone: 'tone-blush',
+          quote: '«Перший місяць пролетів миттєво, а спогадів уже на цілу книгу»',
+          sub: 'Дякую за кожну мить, яку ми провели разом.'
+        },
+        {
+          tone: 'tone-peach',
+          quote: '«Небезпечно високий рівень ніжності та приємних емоцій»',
+          sub: 'Щиро радію, що цей місяць був саме з тобою.'
+        },
+        {
+          tone: 'tone-powder',
+          quote: '«Один погляд — і настрій уже піднімається на кілька пунктів угору»',
+          sub: 'Ти неймовірна, найпрекрасніша красотка.'
         }
       ];
 
-      const decreesAccordionList = document.getElementById('decreesAccordionList');
-      if (decreesAccordionList) {
-        DECREES_LIST.forEach((item) => {
-          const wrap = document.createElement('div');
-          wrap.className = 'decree-item';
+      let anomalyClicks = 0;
+      let lastAnomalyIdx = -1;
 
-          const headerRow = document.createElement('div');
-          headerRow.className = 'decree-header-row';
-
-          const toggleBtn = document.createElement('button');
-          toggleBtn.type = 'button';
-          toggleBtn.className = 'decree-toggle-btn';
-          toggleBtn.setAttribute('aria-expanded', 'false');
-
-          const headingSpan = document.createElement('span');
-          headingSpan.className = 'decree-heading-text';
-          headingSpan.textContent = item.heading;
-
-          const tagSpan = document.createElement('span');
-          tagSpan.className = 'decree-tag';
-          tagSpan.textContent = item.code;
-
-          toggleBtn.appendChild(headingSpan);
-          toggleBtn.appendChild(tagSpan);
-
-          const statusBtn = document.createElement('button');
-          statusBtn.type = 'button';
-          statusBtn.className = `decree-status-btn ${item.confirmed ? 'is-confirmed' : ''}`;
-          statusBtn.textContent = item.confirmed ? '✓ Підтверджено / Виконано' : '○ Підтвердити';
-
-          statusBtn.addEventListener('click', (e) => {
-            e.stopPropagation();
-            item.confirmed = !item.confirmed;
-            statusBtn.classList.toggle('is-confirmed', item.confirmed);
-            statusBtn.textContent = item.confirmed ? '✓ Підтверджено / Виконано' : '○ Підтвердити';
-            if (item.confirmed) {
-              launchHeartSalute(e.clientX, e.clientY, 22);
-              showToast(`${item.code} позначено як підтверджену та виконану 💖`);
-            } else {
-              showToast(`Статус ${item.code} повернуто в очікування`);
-            }
-          });
-
-          toggleBtn.addEventListener('click', () => {
-            const isOpen = wrap.classList.toggle('is-open');
-            toggleBtn.setAttribute('aria-expanded', String(isOpen));
-          });
-
-          const body = document.createElement('div');
-          body.className = 'decree-body';
-          body.textContent = item.body;
-
-          headerRow.appendChild(toggleBtn);
-          headerRow.appendChild(statusBtn);
-          wrap.appendChild(headerRow);
-          wrap.appendChild(body);
-          decreesAccordionList.appendChild(wrap);
-        });
-      }
-
-      const BONUS_PHRASES = [
-        '«За перший місяць разом офіційно присуджується титул головної натхненниці теплих спогадів та щирих усмішок».',
-        '«Видається офіційний бонус: безлімітна порція тепла, уваги й підтримки у кожному наступному дні».',
-        '«Особлива подяка за те, що поруч із тобою так легко, красиво і хочеться берегти кожну мить».',
-        '«Нагорода місяця вручається за природну чарівність, душевність і вміння робити будні світлішими».'
-      ];
-
-      const generateBonusBtn = document.getElementById('generateBonusBtn');
-      const copyBonusBtn = document.getElementById('copyBonusBtn');
-      const bonusProtocolLabel = document.getElementById('bonusProtocolLabel');
-      const bonusIssuedCountBadge = document.getElementById('bonusIssuedCountBadge');
-      const bonusQuoteText = document.getElementById('bonusQuoteText');
-
-      let bonusCounter = 0;
-      let lastBonusIndex = 0;
-
-      if (generateBonusBtn) {
-        generateBonusBtn.addEventListener('click', (e) => {
-          let nextIdx = Math.floor(Math.random() * BONUS_PHRASES.length);
-          if (nextIdx === lastBonusIndex && BONUS_PHRASES.length > 1) {
-            nextIdx = (nextIdx + 1) % BONUS_PHRASES.length;
+      if (fireAnomalyBtn) {
+        fireAnomalyBtn.addEventListener('click', (e) => {
+          let nextIdx = Math.floor(Math.random() * ANOMALIES.length);
+          if (nextIdx === lastAnomalyIdx && ANOMALIES.length > 1) {
+            nextIdx = (nextIdx + 1) % ANOMALIES.length;
           }
-          lastBonusIndex = nextIdx;
-          bonusCounter += 1;
+          lastAnomalyIdx = nextIdx;
+          anomalyClicks += 1;
 
-          const codeText = `№ ${String(bonusCounter).padStart(2, '0')}-М1`;
-          if (bonusProtocolLabel) bonusProtocolLabel.textContent = `Бонус-протокол ${codeText}`;
-          if (bonusIssuedCountBadge) bonusIssuedCountBadge.textContent = `Видано бонусів: ${bonusCounter}`;
-          if (bonusQuoteText) bonusQuoteText.textContent = BONUS_PHRASES[nextIdx];
+          const chosen = ANOMALIES[nextIdx];
+          if (anomalyBox) {
+            anomalyBox.classList.remove('tone-peach', 'tone-powder', 'tone-blush', 'is-pulsing');
+            anomalyBox.classList.add(chosen.tone);
+            void anomalyBox.offsetWidth;
+            anomalyBox.classList.add('is-pulsing');
+          }
+          if (anomalyMeta) anomalyMeta.textContent = `ІМПУЛЬС #${anomalyClicks}`;
+          if (anomalyQuote) anomalyQuote.textContent = chosen.quote;
+          if (anomalySubtext) anomalySubtext.textContent = chosen.sub;
 
           launchHeartSalute(e.clientX, e.clientY, 34);
-          showToast(`Видано бонус ${codeText} 🎖️`);
+          showToast(`Імпульс #${anomalyClicks} запущено ✨`);
         });
       }
 
-      if (copyBonusBtn && bonusQuoteText) {
-        copyBonusBtn.addEventListener('click', () => {
-          const prefix = bonusProtocolLabel ? bonusProtocolLabel.textContent : 'Бонус-протокол';
-          const payload = `${prefix}: ${bonusQuoteText.textContent}`;
+      /* =================================================================
+       * ПОПАП 3: ПРАВИЛА Й БОНУСИ (10 БОНУСІВ)
+       * ================================================================= */
+      const DECREES = [
+        {
+          title: 'Перший місяць разом уже наш — і це тільки початок',
+          done: true
+        },
+        {
+          title: 'Більше теплих розмов, жартів і щирих обіймів',
+          done: false
+        },
+        {
+          title: 'Жодних причин для суму, коли поруч є тепло й турбота',
+          done: false
+        }
+      ];
+
+      const decreesListEl = document.getElementById('decreesList');
+      if (decreesListEl) {
+        DECREES.forEach((decree, index) => {
+          const row = document.createElement('div');
+          row.className = 'decree-item';
+
+          const inner = document.createElement('div');
+          inner.className = 'decree-row';
+
+          const titleEl = document.createElement('span');
+          titleEl.className = 'decree-title';
+          titleEl.textContent = decree.title;
+
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = `decree-check-btn ${decree.done ? 'is-done' : ''}`;
+          btn.textContent = decree.done ? '✓ Виконано' : '○ Відмітити';
+
+          btn.addEventListener('click', (e) => {
+            decree.done = !decree.done;
+            btn.classList.toggle('is-done', decree.done);
+            btn.textContent = decree.done ? '✓ Виконано' : '○ Відмітити';
+            if (decree.done) {
+              launchHeartSalute(e.clientX, e.clientY, 22);
+              showToast(`Пункт #${index + 1} відмічено 💖`);
+            }
+          });
+
+          inner.appendChild(titleEl);
+          inner.appendChild(btn);
+          row.appendChild(inner);
+          decreesListEl.appendChild(row);
+        });
+      }
+
+      const BONUS_QUOTES = [
+        { num: 1, text: '«Бонус №1: безліміт теплих обіймів і щирої підтримки в будь-який день».' },
+        { num: 2, text: '«Бонус №2: улюблена смакота або кава/чай за першим побажанням».' },
+        { num: 3, text: '«Бонус №3: довгі теплі розмови перед сном без поспіху».' },
+        { num: 4, text: '«Бонус №4: позачерговий комплімент, коли настрій хочеться підняти миттєво».' },
+        { num: 5, text: '«Бонус №5: спільний затишний вечір під фільм чи просто ні про що».' },
+        { num: 6, text: '«Бонус №6: повна підтримка всіх твоїх ідей і планів».' },
+        { num: 7, text: '«Бонус №7: ще більше смішних моментів і внутрішніх жартів».' },
+        { num: 8, text: '«Бонус №8: увага й турбота без зайвих слів і нагадувань».' },
+        { num: 9, text: '«Бонус №9: маленькі приємні сюрпризи просто так, без приводу».' },
+        { num: 10, text: '«Бонус №10: головний бонус місяця — бути поруч і берегти наше тепло».' }
+      ];
+
+      const newBonusActBtn = document.getElementById('newBonusActBtn');
+      const copyBonusActBtn = document.getElementById('copyBonusActBtn');
+      const bonusActCode = document.getElementById('bonusActCode');
+      const bonusActCounter = document.getElementById('bonusActCounter');
+      const bonusActQuote = document.getElementById('bonusActQuote');
+
+      let bonusIssued = 0;
+      let lastBonusIdx = 0;
+
+      if (newBonusActBtn) {
+        newBonusActBtn.addEventListener('click', (e) => {
+          let nextIdx = Math.floor(Math.random() * BONUS_QUOTES.length);
+          if (nextIdx === lastBonusIdx && BONUS_QUOTES.length > 1) {
+            nextIdx = (nextIdx + 1) % BONUS_QUOTES.length;
+          }
+          lastBonusIdx = nextIdx;
+          bonusIssued += 1;
+
+          const chosenBonus = BONUS_QUOTES[nextIdx];
+          const numStr = String(chosenBonus.num).padStart(2, '0');
+          if (bonusActCode) bonusActCode.textContent = `Бонус #${numStr} з ${BONUS_QUOTES.length}`;
+          if (bonusActCounter) bonusActCounter.textContent = `Відкрито: ${bonusIssued}`;
+          if (bonusActQuote) bonusActQuote.textContent = chosenBonus.text;
+
+          launchHeartSalute(e.clientX, e.clientY, 32);
+          showToast(`Відкрито бонус #${chosenBonus.num} 🎁`);
+        });
+      }
+
+      if (copyBonusActBtn && bonusActQuote) {
+        copyBonusActBtn.addEventListener('click', () => {
+          const textToCopy = `${bonusActCode ? bonusActCode.textContent : 'Бонус'}: ${bonusActQuote.textContent}`;
           try {
             const ta = document.createElement('textarea');
-            ta.value = payload;
+            ta.value = textToCopy;
             ta.setAttribute('readonly', '');
             ta.style.position = 'fixed';
             ta.style.left = '-9999px';
@@ -2395,581 +2028,634 @@
             ta.select();
             document.execCommand('copy');
             document.body.removeChild(ta);
-            showToast('Текст бонусу скопійовано 📋');
+            showToast('Бонус скопійовано 📋');
           } catch (err) {
-            showToast('Не вдалося скопіювати текст');
+            showToast('Не вдалося скопіювати');
           }
         });
       }
 
       /* =================================================================
-       * МІНІ-ГРА: ВТОМИЛАСЬ ЧИТАТИ? ЛОВИ ЛИШЕ ЧЕРВОНІ СЕРДЕЧКА!
+       * ПОПАП 4: МІНІ-ГРА «ЛОВИ ЛИШЕ ЧЕРВОНІ СЕРДЕЧКА!»
        * ================================================================= */
-      const TARGET_RED_HEARTS = 12;
+      const RED_GOAL = 12;
       const gameCanvas = document.getElementById('redHeartsGameCanvas');
       const gameCtx = gameCanvas ? gameCanvas.getContext('2d') : null;
-      const startRedGameBtn = document.getElementById('startRedGameBtn');
-      const pauseRedGameBtn = document.getElementById('pauseRedGameBtn');
-      const restartRedGameBtn = document.getElementById('restartRedGameBtn');
-      const redScoreValue = document.getElementById('redScoreValue');
-      const redBestValue = document.getElementById('redBestValue');
-      const redStatusValue = document.getElementById('redStatusValue');
-      const redGameFeedbackBox = document.getElementById('redGameFeedbackBox');
-      const gameRestStampBadge = document.getElementById('gameRestStampBadge');
+      const startGameBtn = document.getElementById('startGameBtn');
+      const pauseGameBtn = document.getElementById('pauseGameBtn');
+      const restartGameBtn = document.getElementById('restartGameBtn');
+      const gameScoreLabel = document.getElementById('gameScoreLabel');
+      const gameBestLabel = document.getElementById('gameBestLabel');
+      const gameStateLabel = document.getElementById('gameStateLabel');
+      const gameMessageBox = document.getElementById('gameMessageBox');
 
-      const HEART_KINDS = [
-        { kind: 'red', fill: '#D92B3A', label: 'червоне' },
-        { kind: 'pink', fill: '#E89CAB', label: 'ніжно-рожеве' },
-        { kind: 'peach', fill: '#F0AE99', label: 'персикове' },
-        { kind: 'cream', fill: '#E5C5B5', label: 'кремове' },
-        { kind: 'gold', fill: '#D9A066', label: 'золоте' }
+      const HEART_TYPES = [
+        { kind: 'red', color: '#D92B3A', name: 'червоне' },
+        { kind: 'pink', color: '#E89CAB', name: 'рожеве' },
+        { kind: 'peach', color: '#F0AE99', name: 'персикове' },
+        { kind: 'cream', color: '#E2BEB0', name: 'кремове' },
+        { kind: 'gold', color: '#D69E60', name: 'золоте' }
       ];
 
-      let gameW = 600;
-      let gameH = 290;
-      let gameState = 'idle'; // 'idle' | 'running' | 'paused' | 'won'
-      let redCaught = 0;
-      let redBest = 0;
-      let basketX = 300;
-      const basketW = 92;
-      const basketH = 26;
-      let fallingHearts = [];
-      let spawnCooldown = 0;
-      const keysPressed = { left: false, right: false };
+      let gWidth = 600;
+      let gHeight = 270;
+      let gMode = 'idle'; // 'idle' | 'running' | 'paused' | 'won'
+      let redCount = 0;
+      let redRecord = 0;
+      let basketPosX = 300;
+      const basketWidth = 92;
+      const basketHeight = 26;
+      let drops = [];
+      let dropTimer = 0;
+      const keyMove = { left: false, right: false };
 
-      function resizeRedGameCanvas() {
+      function resizeGameCanvas() {
         if (!gameCanvas || !gameCtx) return;
         const rect = gameCanvas.getBoundingClientRect();
         if (rect.width <= 0 || rect.height <= 0) return;
-        const prevW = gameW || rect.width;
-        const ratio = rect.width / prevW;
-        gameW = rect.width;
-        gameH = rect.height;
+        const prevW = gWidth || rect.width;
+        const scaleX = rect.width / prevW;
+        gWidth = rect.width;
+        gHeight = rect.height;
+
         const dpr = Math.min(window.devicePixelRatio || 1, 2);
-        gameCanvas.width = Math.floor(gameW * dpr);
-        gameCanvas.height = Math.floor(gameH * dpr);
+        gameCanvas.width = Math.floor(gWidth * dpr);
+        gameCanvas.height = Math.floor(gHeight * dpr);
         gameCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
 
-        basketX = Math.max(basketW * 0.5 + 10, Math.min(gameW - basketW * 0.5 - 10, basketX * ratio));
-        for (const hObj of fallingHearts) {
-          hObj.x = Math.max(20, Math.min(gameW - 20, hObj.x * ratio));
+        basketPosX = Math.max(basketWidth * 0.5 + 10, Math.min(gWidth - basketWidth * 0.5 - 10, basketPosX * scaleX));
+        for (const item of drops) {
+          item.x = Math.max(20, Math.min(gWidth - 20, item.x * scaleX));
         }
       }
 
-      function updateGameHud() {
-        if (redScoreValue) redScoreValue.textContent = `${redCaught} / ${TARGET_RED_HEARTS}`;
-        if (redBestValue) redBestValue.textContent = String(redBest);
-        if (redStatusValue) {
-          if (gameState === 'running') redStatusValue.textContent = 'Ловимо червоні!';
-          else if (gameState === 'paused') redStatusValue.textContent = 'На паузі';
-          else if (gameState === 'won') redStatusValue.textContent = 'Ціль виконано!';
-          else redStatusValue.textContent = 'Готово до старту';
+      function refreshGameHud() {
+        if (gameScoreLabel) gameScoreLabel.textContent = `${redCount} / ${RED_GOAL}`;
+        if (gameBestLabel) gameBestLabel.textContent = String(redRecord);
+        if (gameStateLabel) {
+          if (gMode === 'running') gameStateLabel.textContent = 'Гра триває';
+          else if (gMode === 'paused') gameStateLabel.textContent = 'Пауза';
+          else if (gMode === 'won') gameStateLabel.textContent = 'Перемога!';
+          else gameStateLabel.textContent = 'Очікування';
         }
       }
 
-      function spawnFallingHeart() {
-        // Підвищуємо шанс появи червоного сердечка приблизно до 38%
-        const roll = Math.random();
-        let chosen = HEART_KINDS[1 + Math.floor(Math.random() * (HEART_KINDS.length - 1))];
-        if (roll < 0.38) {
-          chosen = HEART_KINDS[0];
-        }
+      function spawnDropHeart() {
+        const pickRed = Math.random() < 0.38;
+        const chosen = pickRed
+          ? HEART_TYPES[0]
+          : HEART_TYPES[1 + Math.floor(Math.random() * (HEART_TYPES.length - 1))];
 
-        const radius = 14 + Math.random() * 4;
-        fallingHearts.push({
-          x: radius + 14 + Math.random() * Math.max(20, gameW - (radius + 14) * 2),
-          y: -radius - 12,
-          vy: 1.55 + Math.random() * 1.15,
-          swayPhase: Math.random() * Math.PI * 2,
-          swaySpeed: 0.03 + Math.random() * 0.02,
-          radius,
+        const r = 14 + Math.random() * 3.5;
+        drops.push({
+          x: r + 14 + Math.random() * Math.max(20, gWidth - (r + 14) * 2),
+          y: -r - 10,
+          vy: 1.55 + Math.random() * 1.1,
+          phase: Math.random() * Math.PI * 2,
+          speedPhase: 0.03 + Math.random() * 0.02,
+          r,
           kind: chosen.kind,
-          fill: chosen.fill,
-          label: chosen.label
+          color: chosen.color,
+          name: chosen.name
         });
       }
 
-      function startRedGame() {
-        if (gameState === 'won') {
-          redCaught = 0;
-          fallingHearts = [];
-          if (gameRestStampBadge) {
-            gameRestStampBadge.textContent = 'Перерва активна';
-            gameRestStampBadge.classList.remove('badge-done');
-          }
+      function startGameRound() {
+        if (gMode === 'won') {
+          redCount = 0;
+          drops = [];
         }
-        gameState = 'running';
-        spawnCooldown = 12;
-        if (startRedGameBtn) startRedGameBtn.disabled = true;
-        if (pauseRedGameBtn) {
-          pauseRedGameBtn.disabled = false;
-          pauseRedGameBtn.innerHTML = '<span>⏸ Пауза</span>';
+        gMode = 'running';
+        dropTimer = 10;
+        if (startGameBtn) startGameBtn.disabled = true;
+        if (pauseGameBtn) {
+          pauseGameBtn.disabled = false;
+          pauseGameBtn.innerHTML = '<span>⏸ Пауза</span>';
         }
-        if (redGameFeedbackBox) {
-          redGameFeedbackBox.textContent = 'Гра триває! Збирай у кошик ТІЛЬКИ червоні сердечка ❤️';
+        if (gameMessageBox) {
+          gameMessageBox.textContent = 'Збирай у кошик ТІЛЬКИ червоні сердечка ❤️';
         }
-        updateGameHud();
+        refreshGameHud();
       }
 
-      function togglePauseRedGame() {
-        if (gameState === 'running') {
-          gameState = 'paused';
-          if (startRedGameBtn) startRedGameBtn.disabled = false;
-          if (pauseRedGameBtn) pauseRedGameBtn.innerHTML = '<span>▶ Продовжити</span>';
-          if (redGameFeedbackBox) redGameFeedbackBox.textContent = 'Гру поставлено на паузу — кошик чекає на тебе.';
-          updateGameHud();
-        } else if (gameState === 'paused') {
-          gameState = 'running';
-          if (startRedGameBtn) startRedGameBtn.disabled = true;
-          if (pauseRedGameBtn) pauseRedGameBtn.innerHTML = '<span>⏸ Пауза</span>';
-          if (redGameFeedbackBox) redGameFeedbackBox.textContent = 'Продовжуємо ловити червоні сердечка ❤️';
-          updateGameHud();
+      function pauseGameRound() {
+        if (gMode === 'running') {
+          gMode = 'paused';
+          if (startGameBtn) startGameBtn.disabled = false;
+          if (pauseGameBtn) pauseGameBtn.innerHTML = '<span>▶ Продовжити</span>';
+          if (gameMessageBox) gameMessageBox.textContent = 'Гру призупинено.';
+          refreshGameHud();
+        } else if (gMode === 'paused') {
+          gMode = 'running';
+          if (startGameBtn) startGameBtn.disabled = true;
+          if (pauseGameBtn) pauseGameBtn.innerHTML = '<span>⏸ Пауза</span>';
+          if (gameMessageBox) gameMessageBox.textContent = 'Продовжуємо ловити червоні сердечка ❤️';
+          refreshGameHud();
         }
       }
 
-      function restartRedGame() {
-        redCaught = 0;
-        fallingHearts = [];
-        spawnCooldown = 10;
-        gameState = 'running';
-        if (gameRestStampBadge) {
-          gameRestStampBadge.textContent = 'Перерва активна';
-          gameRestStampBadge.classList.remove('badge-done');
+      function restartGameRound() {
+        redCount = 0;
+        drops = [];
+        dropTimer = 8;
+        gMode = 'running';
+        if (startGameBtn) startGameBtn.disabled = true;
+        if (pauseGameBtn) {
+          pauseGameBtn.disabled = false;
+          pauseGameBtn.innerHTML = '<span>⏸ Пауза</span>';
         }
-        if (startRedGameBtn) startRedGameBtn.disabled = true;
-        if (pauseRedGameBtn) {
-          pauseRedGameBtn.disabled = false;
-          pauseRedGameBtn.innerHTML = '<span>⏸ Пауза</span>';
+        if (gameMessageBox) {
+          gameMessageBox.textContent = 'Раунд перезапущено! Лови лише червоні сердечка.';
         }
-        if (redGameFeedbackBox) {
-          redGameFeedbackBox.textContent = 'Новий раунд розпочато! Увага: зараховуються лише червоні сердечка.';
-        }
-        updateGameHud();
+        refreshGameHud();
       }
 
-      function handleGameWin() {
-        gameState = 'won';
-        fallingHearts = [];
-        if (startRedGameBtn) startRedGameBtn.disabled = false;
-        if (pauseRedGameBtn) {
-          pauseRedGameBtn.disabled = true;
-          pauseRedGameBtn.innerHTML = '<span>⏸ Пауза</span>';
+      function completeGameWin() {
+        gMode = 'won';
+        drops = [];
+        if (startGameBtn) startGameBtn.disabled = false;
+        if (pauseGameBtn) {
+          pauseGameBtn.disabled = true;
+          pauseGameBtn.innerHTML = '<span>⏸ Пауза</span>';
         }
-        if (gameRestStampBadge) {
-          gameRestStampBadge.textContent = '✓ Перепочинок зараховано';
-          gameRestStampBadge.classList.add('badge-done');
+        if (gameMessageBox) {
+          gameMessageBox.textContent = '🎉 Клас! Усі 12 червоних сердечок у кошику!';
         }
-        if (redGameFeedbackBox) {
-          redGameFeedbackBox.textContent =
-            '🎉 Ура! 12 червоних сердечок зібрано! Бюро офіційно підтверджує: перепочинок від читання пройшов успішно, можна рухатись далі або зіграти ще раз!';
-        }
-        updateGameHud();
-        launchHeartSalute(window.innerWidth * 0.5, window.innerHeight * 0.55, 65);
-        showToast('12 червоних сердечок у кошику! Перепочинок зараховано ❤️');
+        refreshGameHud();
+        launchHeartSalute(window.innerWidth * 0.5, window.innerHeight * 0.5, 64);
+        showToast('12 червоних сердечок спіймано! ❤️');
       }
 
-      function drawBasket(ctx, cx, bottomY) {
-        const left = cx - basketW * 0.5;
-        const top = bottomY - basketH;
+      function renderBasket(ctx, cx, bottomY) {
+        const left = cx - basketWidth * 0.5;
+        const top = bottomY - basketHeight;
 
         ctx.save();
-        // Тінь кошика
-        ctx.fillStyle = 'rgba(62, 39, 43, 0.1)';
-        ctx.beginPath();
-        ctx.ellipse(cx, bottomY + 3, basketW * 0.48, 5, 0, 0, Math.PI * 2);
-        ctx.fill();
-
-        // Корпус кошика
-        ctx.fillStyle = '#C88A7A';
-        ctx.strokeStyle = '#B77464';
+        ctx.fillStyle = '#C48272';
+        ctx.strokeStyle = '#9E5A4B';
         ctx.lineWidth = 2;
         ctx.beginPath();
         ctx.moveTo(left + 4, top + 6);
-        ctx.lineTo(left + basketW - 4, top + 6);
-        ctx.lineTo(left + basketW - 12, bottomY);
+        ctx.lineTo(left + basketWidth - 4, top + 6);
+        ctx.lineTo(left + basketWidth - 12, bottomY);
         ctx.lineTo(left + 12, bottomY);
         ctx.closePath();
         ctx.fill();
         ctx.stroke();
 
-        // Верхній обідок кошика
-        ctx.fillStyle = '#F7DCE0';
+        ctx.fillStyle = '#F8DCE1';
         ctx.beginPath();
-        ctx.roundRect(left, top, basketW, 9, 5);
+        ctx.roundRect(left, top, basketWidth, 9, 5);
         ctx.fill();
         ctx.stroke();
 
-        // Сердечко на кошику
-        ctx.fillStyle = '#FFFDFC';
-        drawHeart(ctx, cx, top + 11, 9, 0);
+        ctx.fillStyle = '#FFFFFF';
+        drawHeartShape(ctx, cx, top + 11, 9, 0);
         ctx.restore();
       }
 
-      function stepRedGame() {
-        if (gameCanvas && gameCtx && gameW > 0 && gameH > 0) {
-          gameCtx.clearRect(0, 0, gameW, gameH);
+      function stepGameLoop() {
+        if (gameCanvas && gameCtx && gWidth > 0 && gHeight > 0) {
+          gameCtx.clearRect(0, 0, gWidth, gHeight);
 
-          // Легка декоративна розмітка зони падіння
-          gameCtx.save();
-          gameCtx.strokeStyle = 'rgba(183, 116, 100, 0.14)';
-          gameCtx.setLineDash([6, 6]);
-          gameCtx.beginPath();
-          gameCtx.moveTo(16, gameH - basketH - 14);
-          gameCtx.lineTo(gameW - 16, gameH - basketH - 14);
-          gameCtx.stroke();
-          gameCtx.restore();
+          if (gMode === 'running') {
+            const stepMove = 6.2;
+            if (keyMove.left) basketPosX -= stepMove;
+            if (keyMove.right) basketPosX += stepMove;
+            basketPosX = Math.max(basketWidth * 0.5 + 10, Math.min(gWidth - basketWidth * 0.5 - 10, basketPosX));
 
-          const moveSpeed = 6.2;
-          if (gameState === 'running') {
-            if (keysPressed.left) basketX -= moveSpeed;
-            if (keysPressed.right) basketX += moveSpeed;
-            basketX = Math.max(basketW * 0.5 + 10, Math.min(gameW - basketW * 0.5 - 10, basketX));
-
-            spawnCooldown -= 1;
-            if (spawnCooldown <= 0) {
-              spawnFallingHeart();
-              spawnCooldown = 36 + Math.floor(Math.random() * 20);
+            dropTimer -= 1;
+            if (dropTimer <= 0) {
+              spawnDropHeart();
+              dropTimer = 35 + Math.floor(Math.random() * 20);
             }
 
-            const basketTop = gameH - basketH - 8;
-            const remaining = [];
+            const basketTop = gHeight - basketHeight - 8;
+            const keep = [];
 
-            for (const hObj of fallingHearts) {
-              hObj.y += hObj.vy;
-              hObj.swayPhase += hObj.swaySpeed;
-              const drawX = hObj.x + Math.sin(hObj.swayPhase) * 10;
+            for (const item of drops) {
+              item.y += item.vy;
+              item.phase += item.speedPhase;
+              const dx = item.x + Math.sin(item.phase) * 10;
 
-              const hitBasket =
-                hObj.y + hObj.radius * 0.6 >= basketTop &&
-                hObj.y - hObj.radius * 0.4 <= gameH - 4 &&
-                Math.abs(drawX - basketX) <= basketW * 0.5 + hObj.radius * 0.45;
+              const caught =
+                item.y + item.r * 0.6 >= basketTop &&
+                item.y - item.r * 0.4 <= gHeight - 4 &&
+                Math.abs(dx - basketPosX) <= basketWidth * 0.5 + item.r * 0.45;
 
-              if (hitBasket) {
-                if (hObj.kind === 'red') {
-                  redCaught += 1;
-                  if (redCaught > redBest) redBest = redCaught;
-                  updateGameHud();
-                  if (redGameFeedbackBox) {
-                    redGameFeedbackBox.textContent = `❤️ Влучно! Червоне сердечко у кошику (${redCaught} з ${TARGET_RED_HEARTS}).`;
+              if (caught) {
+                if (item.kind === 'red') {
+                  redCount += 1;
+                  if (redCount > redRecord) redRecord = redCount;
+                  refreshGameHud();
+                  if (gameMessageBox) {
+                    gameMessageBox.textContent = `❤️ Червоне сердечко спіймано (${redCount} з ${RED_GOAL})`;
                   }
-                  launchHeartSalute(window.innerWidth * 0.5, window.innerHeight * 0.65, 18);
-                  if (redCaught >= TARGET_RED_HEARTS) {
-                    handleGameWin();
+                  launchHeartSalute(window.innerWidth * 0.5, window.innerHeight * 0.6, 16);
+                  if (redCount >= RED_GOAL) {
+                    completeGameWin();
                     break;
                   }
                 } else {
-                  if (redGameFeedbackBox) {
-                    redGameFeedbackBox.textContent = `😉 Ой, це ${hObj.label} сердечко! Бюро зараховує лише ЧЕРВОНІ — спробуй ще!`;
+                  if (gameMessageBox) {
+                    gameMessageBox.textContent = `😉 Це ${item.name} — потрібні лише червоні`;
                   }
-                  showToast(`Потрібні лише червоні сердечка, а не ${hObj.label} 😉`);
+                  showToast(`Потрібні лише червоні сердечка 😉`);
                 }
                 continue;
               }
 
-              if (hObj.y - hObj.radius <= gameH + 20) {
-                remaining.push(hObj);
+              if (item.y - item.r <= gHeight + 20) {
+                keep.push(item);
               }
             }
 
-            if (gameState === 'running') {
-              fallingHearts = remaining;
+            if (gMode === 'running') {
+              drops = keep;
             }
           }
 
-          // Малюємо падаючі сердечка
-          for (const hObj of fallingHearts) {
-            const drawX = hObj.x + Math.sin(hObj.swayPhase) * 10;
-            gameCtx.fillStyle = hObj.fill;
-            drawHeart(gameCtx, drawX, hObj.y - hObj.radius * 0.5, hObj.radius * 1.45, Math.sin(hObj.swayPhase) * 0.14);
+          for (const item of drops) {
+            const dx = item.x + Math.sin(item.phase) * 10;
+            gameCtx.fillStyle = item.color;
+            drawHeartShape(gameCtx, dx, item.y - item.r * 0.5, item.r * 1.45, Math.sin(item.phase) * 0.14);
           }
 
-          // Малюємо кошик
-          drawBasket(gameCtx, basketX, gameH - 8);
+          renderBasket(gameCtx, basketPosX, gHeight - 8);
         }
 
-        requestAnimationFrame(stepRedGame);
+        requestAnimationFrame(stepGameLoop);
       }
 
       if (gameCanvas) {
         gameCanvas.addEventListener('mousemove', (e) => {
           const rect = gameCanvas.getBoundingClientRect();
-          const relX = e.clientX - rect.left;
-          basketX = Math.max(basketW * 0.5 + 10, Math.min(gameW - basketW * 0.5 - 10, relX));
+          basketPosX = Math.max(basketWidth * 0.5 + 10, Math.min(gWidth - basketWidth * 0.5 - 10, e.clientX - rect.left));
         });
 
         gameCanvas.addEventListener('touchmove', (e) => {
           if (!e.touches || !e.touches[0]) return;
           e.preventDefault();
           const rect = gameCanvas.getBoundingClientRect();
-          const relX = e.touches[0].clientX - rect.left;
-          basketX = Math.max(basketW * 0.5 + 10, Math.min(gameW - basketW * 0.5 - 10, relX));
+          basketPosX = Math.max(basketWidth * 0.5 + 10, Math.min(gWidth - basketWidth * 0.5 - 10, e.touches[0].clientX - rect.left));
         }, { passive: false });
       }
 
       window.addEventListener('keydown', (e) => {
         if (e.key === 'ArrowLeft' || e.key === 'a' || e.key === 'A' || e.key === 'ф' || e.key === 'Ф') {
-          keysPressed.left = true;
+          keyMove.left = true;
         } else if (e.key === 'ArrowRight' || e.key === 'd' || e.key === 'D' || e.key === 'в' || e.key === 'В') {
-          keysPressed.right = true;
+          keyMove.right = true;
         }
       });
 
       window.addEventListener('keyup', (e) => {
         if (e.key === 'ArrowLeft' || e.key === 'a' || e.key === 'A' || e.key === 'ф' || e.key === 'Ф') {
-          keysPressed.left = false;
+          keyMove.left = false;
         } else if (e.key === 'ArrowRight' || e.key === 'd' || e.key === 'D' || e.key === 'в' || e.key === 'В') {
-          keysPressed.right = false;
+          keyMove.right = false;
         }
       });
 
-      if (startRedGameBtn) startRedGameBtn.addEventListener('click', startRedGame);
-      if (pauseRedGameBtn) pauseRedGameBtn.addEventListener('click', togglePauseRedGame);
-      if (restartRedGameBtn) restartRedGameBtn.addEventListener('click', restartRedGame);
+      if (startGameBtn) startGameBtn.addEventListener('click', startGameRound);
+      if (pauseGameBtn) pauseGameBtn.addEventListener('click', pauseGameRound);
+      if (restartGameBtn) restartGameBtn.addEventListener('click', restartGameRound);
 
       /* =================================================================
-       * БЛОК 4: СЕКРЕТНИЙ СЕЙФ СПОГАДІВ (КОД 0911) ТА ГАЛЕРЕЯ
+       * ПОПАП 5: СЕКРЕТНИЙ СЕЙФ (0911) ТА СЦЕНАРІЙ ЛИСТА
+       * 1) по центру друкується набір літер
+       * 2) з'являється «Ой, не те…»
+       * 3) лист загоряється (полум'я, іскри, попіл, дим і прогоряння)
+       * 4) відкривається справжній лист подяки із сердечком
        * ================================================================= */
-      const SECRET_CODE = '0911';
+      const VAULT_PIN = '0911';
       const vaultPinInput = document.getElementById('vaultPinInput');
-      const unlockVaultBtn = document.getElementById('unlockVaultBtn');
-      const lockVaultAgainBtn = document.getElementById('lockVaultAgainBtn');
-      const vaultClearBtn = document.getElementById('vaultClearBtn');
-      const vaultBackspaceBtn = document.getElementById('vaultBackspaceBtn');
-      const vaultLockedCabinet = document.getElementById('vaultLockedCabinet');
-      const vaultGalleryPanel = document.getElementById('vaultGalleryPanel');
-      const vaultFeedbackText = document.getElementById('vaultFeedbackText');
+      const vaultSubmitPinBtn = document.getElementById('vaultSubmitPinBtn');
+      const vaultClearPinBtn = document.getElementById('vaultClearPinBtn');
+      const vaultDelPinBtn = document.getElementById('vaultDelPinBtn');
+      const vaultLockView = document.getElementById('vaultLockView');
+      const vaultErrorMsg = document.getElementById('vaultErrorMsg');
+      const lockVaultBtn = document.getElementById('lockVaultBtn');
 
-      function renderVaultGallery() {
-        const activeImg = document.getElementById('galleryActiveImg');
-        const dateTag = document.getElementById('galleryDateTag');
-        const captionText = document.getElementById('galleryCaptionText');
-        const counterLabel = document.getElementById('galleryCounterLabel');
-        const thumbsGrid = document.getElementById('galleryThumbnailsGrid');
+      const letterSceneStage = document.getElementById('letterSceneStage');
+      const sceneStepLabel = document.getElementById('sceneStepLabel');
+      const letterFireArena = document.getElementById('letterFireArena');
+      const draftSheetCard = document.getElementById('draftSheetCard');
+      const centerGibberishText = document.getElementById('centerGibberishText');
+      const oopsNotThatBadge = document.getElementById('oopsNotThatBadge');
+      const fireEffectCanvas = document.getElementById('fireEffectCanvas');
+      const fireCtx = fireEffectCanvas ? fireEffectCanvas.getContext('2d') : null;
+      const realThankYouLetter = document.getElementById('realThankYouLetter');
+      const replayLetterSceneBtn = document.getElementById('replayLetterSceneBtn');
+      const replayFromLetterBtn = document.getElementById('replayFromLetterBtn');
 
-        if (!activeGalleryList.length) return;
-        activeSlideIndex = ((activeSlideIndex % activeGalleryList.length) + activeGalleryList.length) % activeGalleryList.length;
-        const slide = activeGalleryList[activeSlideIndex];
+      const GIBBERISH_SAMPLE = 'ХФЬКП-902-ЛРМЗ-ЩЮ';
+      let fWidth = 600;
+      let fHeight = 330;
+      let sceneTimers = [];
+      let isBurningNow = false;
+      let burnStartedAt = 0;
+      const burnTotalMs = 2100;
+      let fireParticles = [];
+      let fireAnimId = null;
 
-        if (activeImg) {
-          activeImg.src = slide.src;
-          activeImg.alt = slide.caption || `Фото ${activeSlideIndex + 1}`;
-          activeImg.onerror = function () {
-            this.onerror = null;
-            this.src = buildPlaceholderSvg(
-              String(activeSlideIndex + 1).padStart(2, '0'),
-              'Спогад',
-              slide.caption || 'Фото з архіву',
-              '#F7DCE0',
-              '#F3C6B8'
-            );
-          };
+      function clearSceneTimers() {
+        sceneTimers.forEach((id) => clearTimeout(id));
+        sceneTimers = [];
+      }
+
+      function resizeFireCanvas() {
+        if (!letterFireArena || !fireEffectCanvas || !fireCtx) return;
+        const rect = letterFireArena.getBoundingClientRect();
+        if (rect.width <= 0 || rect.height <= 0) return;
+        fWidth = rect.width;
+        fHeight = rect.height;
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        fireEffectCanvas.width = Math.floor(fWidth * dpr);
+        fireEffectCanvas.height = Math.floor(fHeight * dpr);
+        fireCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+
+      function emitFireParticles(now) {
+        if (!draftSheetCard || !letterFireArena || fWidth <= 0 || fHeight <= 0) return;
+        const dRect = draftSheetCard.getBoundingClientRect();
+        const aRect = letterFireArena.getBoundingClientRect();
+
+        const left = Math.max(12, dRect.left - aRect.left);
+        const right = Math.min(fWidth - 12, dRect.right - aRect.left);
+        const top = Math.max(12, dRect.top - aRect.top);
+        const bottom = Math.min(fHeight - 12, dRect.bottom - aRect.top);
+
+        const elapsed = Math.max(0, now - burnStartedAt);
+        const prog = Math.min(1, elapsed / burnTotalMs);
+
+        for (let i = 0; i < 8; i++) {
+          const side = Math.random();
+          let px = left + Math.random() * Math.max(30, right - left);
+          let py = top;
+          if (side < 0.42) {
+            py = top + (Math.random() - 0.5) * 8;
+          } else if (side < 0.72) {
+            py = bottom + (Math.random() - 0.5) * 8;
+          } else if (side < 0.86) {
+            px = left + (Math.random() - 0.5) * 6;
+            py = top + Math.random() * Math.max(24, bottom - top);
+          } else {
+            px = right + (Math.random() - 0.5) * 6;
+            py = top + Math.random() * Math.max(24, bottom - top);
+          }
+
+          const spark = Math.random() < 0.45;
+          fireParticles.push({
+            kind: spark ? 'spark' : 'flame',
+            x: px,
+            y: py,
+            vx: (Math.random() - 0.5) * (spark ? 3.2 : 1.1),
+            vy: spark ? -(1.8 + Math.random() * 3.6) : -(1.2 + Math.random() * 2.5),
+            size: spark ? 2 + Math.random() * 2.4 : 8 + Math.random() * 11,
+            alpha: 0.92 * (1 - prog * 0.2),
+            fade: spark ? 0.024 : 0.032
+          });
         }
-        if (dateTag) dateTag.textContent = slide.date || '1 місяць разом';
-        if (captionText) captionText.textContent = slide.caption || '';
-        if (counterLabel) counterLabel.textContent = `Фото ${activeSlideIndex + 1} з ${activeGalleryList.length}`;
 
-        if (thumbsGrid) {
-          thumbsGrid.innerHTML = '';
-          activeGalleryList.forEach((item, idx) => {
-            const thumbBtn = document.createElement('button');
-            thumbBtn.type = 'button';
-            thumbBtn.className = `thumb-card ${idx === activeSlideIndex ? 'is-active' : ''}`;
-            thumbBtn.setAttribute('aria-label', `Відкрити фото ${idx + 1}`);
-
-            const img = document.createElement('img');
-            img.src = item.src;
-            img.alt = item.caption || `Мініатюра ${idx + 1}`;
-            img.onerror = function () {
-              this.onerror = null;
-              this.src = buildPlaceholderSvg(String(idx + 1).padStart(2, '0'), 'Фото', '', '#F7DCE0', '#EBC3C9');
-            };
-
-            const label = document.createElement('span');
-            label.className = 'thumb-label';
-            label.textContent = item.caption || `Спогад ${idx + 1}`;
-
-            thumbBtn.appendChild(img);
-            thumbBtn.appendChild(label);
-            thumbBtn.addEventListener('click', () => {
-              activeSlideIndex = idx;
-              renderVaultGallery();
-            });
-            thumbsGrid.appendChild(thumbBtn);
+        for (let j = 0; j < 4; j++) {
+          const isSmoke = j % 2 === 0;
+          fireParticles.push({
+            kind: isSmoke ? 'smoke' : 'ash',
+            x: left + Math.random() * Math.max(30, right - left),
+            y: top + Math.random() * Math.max(30, (bottom - top) * 0.75),
+            vx: (Math.random() - 0.5) * 1.1,
+            vy: -(1.0 + Math.random() * 1.8),
+            size: isSmoke ? 10 + Math.random() * 10 : 3 + Math.random() * 3.5,
+            alpha: isSmoke ? 0.34 : 0.85,
+            fade: isSmoke ? 0.009 : 0.014
           });
         }
       }
 
-      function verifyVaultPin(clickX, clickY) {
-        const candidate = vaultPinInput ? vaultPinInput.value.trim() : '';
-        if (candidate === SECRET_CODE) {
-          if (vaultLockedCabinet) vaultLockedCabinet.style.display = 'none';
-          if (vaultGalleryPanel) vaultGalleryPanel.classList.add('is-open');
-          if (vaultFeedbackText) vaultFeedbackText.textContent = '';
-          activeSlideIndex = 0;
-          renderVaultGallery();
-          launchHeartSalute(clickX, clickY, 68);
-          showToast('Сейф 0911 відчинено! Галерея спогадів готова 🗝️💗');
+      function stepFireParticles(now) {
+        if (!fireEffectCanvas || !fireCtx) return;
+        fireCtx.clearRect(0, 0, fWidth, fHeight);
+
+        if (isBurningNow) {
+          emitFireParticles(now);
+        }
+
+        fireParticles = fireParticles.filter((p) => p.alpha > 0.02);
+
+        for (const p of fireParticles) {
+          p.x += p.vx + Math.sin((p.y + now * 0.02) * 0.04) * 0.45;
+          p.y += p.vy;
+          p.alpha -= p.fade;
+          if (p.kind === 'smoke') p.size += 0.16;
+
+          fireCtx.save();
+          fireCtx.globalAlpha = Math.max(0, p.alpha);
+          if (p.kind === 'flame') {
+            const grad = fireCtx.createRadialGradient(p.x, p.y, 1, p.x, p.y, p.size);
+            grad.addColorStop(0, '#FFF4B8');
+            grad.addColorStop(0.45, '#FF7A24');
+            grad.addColorStop(1, 'rgba(217, 43, 58, 0)');
+            fireCtx.fillStyle = grad;
+            fireCtx.beginPath();
+            fireCtx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+            fireCtx.fill();
+          } else if (p.kind === 'spark') {
+            fireCtx.fillStyle = '#FFB347';
+            fireCtx.beginPath();
+            fireCtx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+            fireCtx.fill();
+          } else if (p.kind === 'ash') {
+            fireCtx.fillStyle = '#4A2C26';
+            fireCtx.fillRect(p.x - p.size * 0.5, p.y - p.size * 0.5, p.size, p.size * 0.7);
+          } else {
+            fireCtx.fillStyle = 'rgba(205, 186, 182, 0.72)';
+            fireCtx.beginPath();
+            fireCtx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+            fireCtx.fill();
+          }
+          fireCtx.restore();
+        }
+
+        if (isBurningNow || fireParticles.length > 0) {
+          fireAnimId = requestAnimationFrame(stepFireParticles);
         } else {
-          if (vaultLockedCabinet) {
-            vaultLockedCabinet.classList.remove('vault-shake');
-            void vaultLockedCabinet.offsetWidth;
-            vaultLockedCabinet.classList.add('vault-shake');
-          }
-          if (vaultFeedbackText) {
-            vaultFeedbackText.textContent = 'Сейф не піддається, спробуй ще раз 😉';
-          }
-          if (vaultPinInput) {
-            vaultPinInput.value = '';
-          }
+          fireAnimId = null;
+          fireCtx.clearRect(0, 0, fWidth, fHeight);
         }
       }
 
-      document.querySelectorAll('.vault-digit-btn').forEach((btn) => {
+      function startLetterSequence() {
+        clearSceneTimers();
+        resizeFireCanvas();
+        isBurningNow = false;
+        fireParticles = [];
+
+        if (realThankYouLetter) realThankYouLetter.classList.remove('is-revealed');
+        if (oopsNotThatBadge) oopsNotThatBadge.classList.remove('is-shown');
+        if (draftSheetCard) {
+          draftSheetCard.style.display = 'flex';
+          draftSheetCard.classList.remove('is-burning', 'is-burned-away');
+        }
+        if (centerGibberishText) centerGibberishText.textContent = '';
+        if (sceneStepLabel) sceneStepLabel.textContent = 'Друкується текст...';
+
+        let charIdx = 0;
+        const typeNextChar = () => {
+          if (charIdx < GIBBERISH_SAMPLE.length) {
+            if (centerGibberishText) {
+              centerGibberishText.textContent += GIBBERISH_SAMPLE[charIdx];
+            }
+            charIdx += 1;
+            sceneTimers.push(setTimeout(typeNextChar, 85));
+          } else {
+            sceneTimers.push(setTimeout(() => {
+              if (oopsNotThatBadge) oopsNotThatBadge.classList.add('is-shown');
+              if (sceneStepLabel) sceneStepLabel.textContent = 'Ой, не те…';
+            }, 350));
+
+            sceneTimers.push(setTimeout(() => {
+              isBurningNow = true;
+              burnStartedAt = performance.now();
+              if (draftSheetCard) draftSheetCard.classList.add('is-burning');
+              if (!fireAnimId) {
+                fireAnimId = requestAnimationFrame(stepFireParticles);
+              }
+            }, 1050));
+
+            sceneTimers.push(setTimeout(() => {
+              if (draftSheetCard) draftSheetCard.classList.add('is-burned-away');
+            }, 1850));
+
+            sceneTimers.push(setTimeout(() => {
+              isBurningNow = false;
+              if (draftSheetCard) draftSheetCard.style.display = 'none';
+              if (realThankYouLetter) realThankYouLetter.classList.add('is-revealed');
+              if (sceneStepLabel) sceneStepLabel.textContent = 'Справжній лист ❤️';
+              launchHeartSalute(window.innerWidth * 0.5, window.innerHeight * 0.5, 62);
+            }, 1050 + burnTotalMs));
+          }
+        };
+
+        sceneTimers.push(setTimeout(typeNextChar, 220));
+      }
+
+      function resetVaultScene() {
+        clearSceneTimers();
+        isBurningNow = false;
+        fireParticles = [];
+        if (realThankYouLetter) realThankYouLetter.classList.remove('is-revealed');
+        if (oopsNotThatBadge) oopsNotThatBadge.classList.remove('is-shown');
+        if (draftSheetCard) {
+          draftSheetCard.style.display = 'flex';
+          draftSheetCard.classList.remove('is-burning', 'is-burned-away');
+        }
+        if (centerGibberishText) centerGibberishText.textContent = '';
+        if (fireCtx && fWidth > 0 && fHeight > 0) {
+          fireCtx.clearRect(0, 0, fWidth, fHeight);
+        }
+      }
+
+      function checkVaultPin(clickX, clickY) {
+        const val = vaultPinInput ? vaultPinInput.value.trim() : '';
+        if (val === VAULT_PIN) {
+          if (vaultLockView) vaultLockView.style.display = 'none';
+          if (letterSceneStage) letterSceneStage.classList.add('is-active');
+          if (vaultErrorMsg) vaultErrorMsg.textContent = '';
+          launchHeartSalute(clickX, clickY, 64);
+          showToast('Сейф 0911 відкрито ❤️');
+          setTimeout(startLetterSequence, 120);
+        } else {
+          if (vaultLockView) {
+            vaultLockView.classList.remove('vault-shake');
+            void vaultLockView.offsetWidth;
+            vaultLockView.classList.add('vault-shake');
+          }
+          if (vaultErrorMsg) vaultErrorMsg.textContent = 'Невірний код 😉';
+          if (vaultPinInput) vaultPinInput.value = '';
+        }
+      }
+
+      document.querySelectorAll('.vault-num-btn').forEach((btn) => {
         btn.addEventListener('click', (e) => {
           if (!vaultPinInput) return;
           if (vaultPinInput.value.length < 4) {
-            vaultPinInput.value += btn.getAttribute('data-digit') || '';
-            if (vaultFeedbackText) vaultFeedbackText.textContent = '';
+            vaultPinInput.value += btn.getAttribute('data-num') || '';
+            if (vaultErrorMsg) vaultErrorMsg.textContent = '';
             if (vaultPinInput.value.length === 4) {
-              verifyVaultPin(e.clientX, e.clientY);
+              checkVaultPin(e.clientX, e.clientY);
             }
           }
         });
       });
 
-      if (vaultClearBtn && vaultPinInput) {
-        vaultClearBtn.addEventListener('click', () => {
+      if (vaultClearPinBtn && vaultPinInput) {
+        vaultClearPinBtn.addEventListener('click', () => {
           vaultPinInput.value = '';
-          if (vaultFeedbackText) vaultFeedbackText.textContent = '';
+          if (vaultErrorMsg) vaultErrorMsg.textContent = '';
         });
       }
 
-      if (vaultBackspaceBtn && vaultPinInput) {
-        vaultBackspaceBtn.addEventListener('click', () => {
+      if (vaultDelPinBtn && vaultPinInput) {
+        vaultDelPinBtn.addEventListener('click', () => {
           vaultPinInput.value = vaultPinInput.value.slice(0, -1);
-          if (vaultFeedbackText) vaultFeedbackText.textContent = '';
+          if (vaultErrorMsg) vaultErrorMsg.textContent = '';
         });
       }
 
       if (vaultPinInput) {
         vaultPinInput.addEventListener('input', () => {
           vaultPinInput.value = vaultPinInput.value.replace(/\D/g, '').slice(0, 4);
-          if (vaultFeedbackText) vaultFeedbackText.textContent = '';
+          if (vaultErrorMsg) vaultErrorMsg.textContent = '';
         });
         vaultPinInput.addEventListener('keydown', (e) => {
           if (e.key === 'Enter') {
             e.preventDefault();
-            verifyVaultPin();
+            checkVaultPin();
           }
         });
       }
 
-      if (unlockVaultBtn) {
-        unlockVaultBtn.addEventListener('click', (e) => verifyVaultPin(e.clientX, e.clientY));
+      if (vaultSubmitPinBtn) {
+        vaultSubmitPinBtn.addEventListener('click', (e) => checkVaultPin(e.clientX, e.clientY));
       }
 
-      if (lockVaultAgainBtn) {
-        lockVaultAgainBtn.addEventListener('click', () => {
-          if (vaultGalleryPanel) vaultGalleryPanel.classList.remove('is-open');
-          if (vaultLockedCabinet) vaultLockedCabinet.style.display = 'grid';
+      if (lockVaultBtn) {
+        lockVaultBtn.addEventListener('click', () => {
+          resetVaultScene();
+          if (letterSceneStage) letterSceneStage.classList.remove('is-active');
+          if (vaultLockView) vaultLockView.style.display = 'grid';
           if (vaultPinInput) vaultPinInput.value = '';
           showToast('Сейф зачинено 🔒');
         });
       }
 
-      const galleryPrevBtn = document.getElementById('galleryPrevBtn');
-      const galleryNextBtn = document.getElementById('galleryNextBtn');
-      if (galleryPrevBtn) {
-        galleryPrevBtn.addEventListener('click', () => {
-          activeSlideIndex -= 1;
-          renderVaultGallery();
-        });
+      if (replayLetterSceneBtn) {
+        replayLetterSceneBtn.addEventListener('click', startLetterSequence);
       }
-      if (galleryNextBtn) {
-        galleryNextBtn.addEventListener('click', () => {
-          activeSlideIndex += 1;
-          renderVaultGallery();
-        });
+      if (replayFromLetterBtn) {
+        replayFromLetterBtn.addEventListener('click', startLetterSequence);
       }
 
       /* =================================================================
-       * БЛОК 5: СЕРДЕЧКО ВНИЗУ ТА ІНСТРУКЦІЯ ЗАВАНТАЖЕННЯ ФОТО
-       * ================================================================= */
-      const photoGuideModal = document.getElementById('photoGuideModal');
-      const bottomHeartGuideBtn = document.getElementById('bottomHeartGuideBtn');
-      const bottomHeartGuideLinkBtn = document.getElementById('bottomHeartGuideLinkBtn');
-      const closePhotoGuideBtn = document.getElementById('closePhotoGuideBtn');
-      const donePhotoGuideBtn = document.getElementById('donePhotoGuideBtn');
-      const testPhotosInput = document.getElementById('testPhotosInput');
-      const testPhotosStatus = document.getElementById('testPhotosStatus');
-
-      function openGuideModal() {
-        if (photoGuideModal) photoGuideModal.classList.add('is-open');
-      }
-
-      function closeGuideModal() {
-        if (photoGuideModal) photoGuideModal.classList.remove('is-open');
-      }
-
-      if (bottomHeartGuideBtn) bottomHeartGuideBtn.addEventListener('click', openGuideModal);
-      if (bottomHeartGuideLinkBtn) bottomHeartGuideLinkBtn.addEventListener('click', openGuideModal);
-      if (closePhotoGuideBtn) closePhotoGuideBtn.addEventListener('click', closeGuideModal);
-      if (donePhotoGuideBtn) donePhotoGuideBtn.addEventListener('click', closeGuideModal);
-
-      if (photoGuideModal) {
-        photoGuideModal.addEventListener('click', (e) => {
-          if (e.target === photoGuideModal) closeGuideModal();
-        });
-      }
-
-      document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape') closeGuideModal();
-      });
-
-      if (testPhotosInput) {
-        testPhotosInput.addEventListener('change', (e) => {
-          const picked = Array.from(e.target.files || []);
-          if (!picked.length) return;
-
-          activeGalleryList = picked.map((file, idx) => ({
-            src: URL.createObjectURL(file),
-            caption: `Тестовий спогад: ${file.name.replace(/\.[^/.]+$/, '')} 💗`,
-            date: `Тест у браузері • Фото ${idx + 1}`
-          }));
-          activeSlideIndex = 0;
-
-          if (testPhotosStatus) {
-            testPhotosStatus.textContent = `Підвантажено для тесту: ${activeGalleryList.length}`;
-          }
-
-          renderVaultGallery();
-          launchHeartSalute(window.innerWidth * 0.5, window.innerHeight * 0.5, 44);
-          showToast(`Завантажено ${activeGalleryList.length} фото у галерею сесії 📸`);
-        });
-      }
-
-      /* =================================================================
-       * СТАРТ СТОРІНКИ
+       * ІНІЦІАЛІЗАЦІЯ
        * ================================================================= */
       window.addEventListener('resize', () => {
         initBgHearts();
         initFxCanvas();
         resizeSignatureCanvas();
-        resizeDetectorCanvas();
-        resizeRedGameCanvas();
+        resizeGameCanvas();
+        resizeFireCanvas();
       });
 
       initBgHearts();
       initFxCanvas();
       resizeSignatureCanvas();
-      resizeDetectorCanvas();
-      resizeRedGameCanvas();
-      updateDetectorScoreDisplay();
-      updateGameHud();
-      renderVaultGallery();
+      resizeGameCanvas();
+      resizeFireCanvas();
+      refreshGameHud();
       stepBgHearts();
-      stepDetectorField();
-      stepRedGame();
+      stepGameLoop();
     })();
   </script>
 </body>
